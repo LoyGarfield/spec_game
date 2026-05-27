@@ -1,0 +1,12 @@
+{
+  "name": "specgame",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tts:manifest": "node tools/collect-tts-manifest.mjs",
+    "tts:generate": "node tools/generate-tts-audio.mjs"
+  },
+  "dependencies": {
+    "openai": "^6.6.0"
+  }
+}

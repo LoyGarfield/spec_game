@@ -1,0 +1,106 @@
+{
+  "default": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Natural and grounded. Tone: Neutral and clear. Pacing: Steady. Emotion: Restrained. Pronunciation: Crisp Russian diction."
+  },
+  "narrator": {
+    "voice": "marin",
+    "instructions": "Voice Affect: Cinematic narrator. Tone: Calm and confident. Pacing: Slightly slower than normal. Emotion: Controlled and vivid. Pauses: Short pauses at commas."
+  },
+  "curator": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Senior mentor. Tone: Strict but supportive. Pacing: Measured and clear. Emotion: Composed authority."
+  },
+  "mentor": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Experienced operative mentor. Tone: Focused and analytical. Pacing: Steady. Emotion: Low-key intensity."
+  },
+  "klaus": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Polished foreign diplomat. Tone: Smooth and confident. Pacing: Moderate. Emotion: Charming and controlled. Pronunciation: Slightly foreign accent in Russian."
+  },
+  "call": {
+    "voice": "marin",
+    "instructions": "Voice Affect: Phone call voice. Tone: Functional and concise. Pacing: Slightly fast. Emotion: Minimal."
+  },
+  "phone_voice": {
+    "voice": "marin",
+    "instructions": "Voice Affect: Distanced phone line. Tone: Brief and tense. Pacing: Fast."
+  },
+  "commander": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Commanding officer. Tone: Firm and direct. Pacing: Controlled. Emotion: Determined."
+  },
+  "negotiator": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Crisis negotiator. Tone: Calm and persuasive. Pacing: Slow and deliberate. Emotion: Stable under pressure."
+  },
+  "teammate": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Field officer. Tone: Alert and practical. Pacing: Slightly fast. Emotion: Focused urgency."
+  },
+  "terrorist": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Aggressive and threatening. Tone: Hard and confrontational. Pacing: Choppy. Emotion: Volatile tension."
+  },
+  "zhandos": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Young but professional operative. Tone: Focused and respectful. Pacing: Moderate. Emotion: Controlled tension."
+  },
+  "jandos": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Young but professional operative. Tone: Focused and respectful. Pacing: Moderate. Emotion: Controlled tension."
+  },
+  "gulmira": {
+    "voice": "marin",
+    "instructions": "Voice Affect: Confident and socially agile. Tone: Warm but guarded. Pacing: Moderate. Emotion: Subtle manipulation."
+  },
+  "gulmira_posrednica": {
+    "voice": "marin",
+    "instructions": "Voice Affect: Street-smart intermediary. Tone: Informal and careful. Pacing: Moderate. Emotion: Opportunistic confidence."
+  },
+  "damir": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Mid-level official. Tone: Defensive and restrained. Pacing: Moderate. Emotion: Nervous undertone."
+  },
+  "aitbekov": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: High-ranking official. Tone: Polished and self-assured. Pacing: Moderate. Emotion: Controlled superiority."
+  },
+  "timur": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Investigative and sharp. Tone: Direct. Pacing: Brisk. Emotion: Persistent focus."
+  },
+  "asylbek": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Businesslike and pragmatic. Tone: Neutral. Pacing: Moderate. Emotion: Reserved."
+  },
+  "daulet_analyst": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Analyst brief. Tone: Dry and precise. Pacing: Measured. Emotion: Minimal. Pronunciation: Emphasize numbers and names clearly."
+  },
+  "dauleT_analyst": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Analyst brief. Tone: Dry and precise. Pacing: Measured. Emotion: Minimal. Pronunciation: Emphasize numbers and names clearly."
+  },
+  "dauyenov": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Veteran operative. Tone: Controlled and practical. Pacing: Moderate. Emotion: Calm intensity."
+  },
+  "ibrayev": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Senior official. Tone: Formal and composed. Pacing: Moderate. Emotion: Restrained."
+  },
+  "kaisar": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Tactical officer. Tone: Direct and concise. Pacing: Slightly fast. Emotion: Controlled urgency."
+  },
+  "player": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Main protagonist internal dialogue. Tone: Thoughtful and decisive. Pacing: Moderate. Emotion: Focused."
+  },
+  "cybermentor": {
+    "voice": "cedar",
+    "instructions": "Voice Affect: Digital mentor. Tone: Analytical and calm. Pacing: Steady. Emotion: Neutral."
+  }
+}

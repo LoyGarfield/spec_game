@@ -1,0 +1,3812 @@
+[
+  {
+    "nodeId": "24",
+    "lineIndex": 0,
+    "speakerId": "timur",
+    "speakerNormalized": "timur",
+    "speakerName": "timur",
+    "scenario": "other",
+    "text": "Да... Мой сын там. Второй класс. Они мёрзнут!",
+    "outputRelPath": "assets/voices/generated/24/l001_timur.mp3"
+  },
+  {
+    "nodeId": "24",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Тимур предоставляет все записи звонков, транзакции, договоры. Вся цепочка преступления.",
+    "outputRelPath": "assets/voices/generated/24/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "24",
+    "lineIndex": 2,
+    "speakerId": "timur",
+    "speakerNormalized": "timur",
+    "speakerName": "timur",
+    "scenario": "other",
+    "text": "Я с вами. Ради семьи.",
+    "outputRelPath": "assets/voices/generated/24/l003_timur.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_bad",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Замок отклоняет код и издаёт короткий звуковой сигнал. Коридор на секунду замирает.",
+    "outputRelPath": "assets/voices/generated/at_after_lock_bad/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_bad",
+    "lineIndex": 1,
+    "speakerId": "terrorist",
+    "speakerNormalized": "terrorist",
+    "speakerName": "Террорист",
+    "scenario": "antiterror",
+    "text": "Эй! Там кто-то есть? Я слышал звук! Без фокусов, иначе будут последствия!",
+    "outputRelPath": "assets/voices/generated/at_after_lock_bad/l002_terrorist.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_bad",
+    "lineIndex": 2,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "antiterror",
+    "text": "Шанс на внезапность стал меньше, но мы всё ещё рядом. Нужно действовать аккуратно.",
+    "outputRelPath": "assets/voices/generated/at_after_lock_bad/l003_teammate.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_bad",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Ситуация усложнилась, но не критично. Выбираем план действий.",
+    "outputRelPath": "assets/voices/generated/at_after_lock_bad/l004_commander.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_good",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Замок тихо щёлкает, дверь открывается без лишнего звука. Группа занимает позиции у офиса.",
+    "outputRelPath": "assets/voices/generated/at_after_lock_good/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_good",
+    "lineIndex": 1,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "antiterror",
+    "text": "Отлично. Мы здесь, а они нас пока не слышат. Есть шанс сделать вход максимально точечным.",
+    "outputRelPath": "assets/voices/generated/at_after_lock_good/l002_teammate.mp3"
+  },
+  {
+    "nodeId": "at_after_lock_good",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Хорошая работа. Осталось утвердить план входа.",
+    "outputRelPath": "assets/voices/generated/at_after_lock_good/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_arrival",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Машина останавливается у оцепления. На улице — патрульные экипажи, медики дежурят неподалёку, часть квартала перекрыта.",
+    "outputRelPath": "assets/voices/generated/at_arrival/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_arrival",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "По предварительным данным — трое вооружённых. Заложники в одном из офисов. Переговорщик уже на связи.",
+    "outputRelPath": "assets/voices/generated/at_arrival/l002_commander.mp3"
+  },
+  {
+    "nodeId": "at_arrival",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Время идёт. С чего, по-твоему, нужно начать нам, Жандос?",
+    "outputRelPath": "assets/voices/generated/at_arrival/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_arrival_info",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Часть информации удаётся собрать по видеонаблюдению и словам очевидцев. Полной картины всё равно нет, но очертания ситуации проявляются.",
+    "outputRelPath": "assets/voices/generated/at_arrival_info/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_arrival_info",
+    "lineIndex": 1,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Связь с лидером есть. Требует машину, деньги и «чистый коридор». Угрожает заложникам, если заметит движение внутри.",
+    "outputRelPath": "assets/voices/generated/at_arrival_info/l002_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_arrival_info",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Нужно выиграть время и при этом понимать, что происходит внутри. Жандос, какую линию переговоров предлагаешь?",
+    "outputRelPath": "assets/voices/generated/at_arrival_info/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_ending_assault_fail",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Штурм начинается при неполном понимании положения заложников. Захватчики используют людей как прикрытие.",
+    "outputRelPath": "assets/voices/generated/at_ending_assault_fail/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_ending_assault_fail",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Сценарий останавливают: в реальных условиях подобное решение могло привести к тяжёлым последствиям для гражданских.",
+    "outputRelPath": "assets/voices/generated/at_ending_assault_fail/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "at_ending_assault_fail",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Решительность без учёта рисков — не то, чего ждут от профессионала. В КНБ важно сочетать скорость и оценку обстановки.",
+    "outputRelPath": "assets/voices/generated/at_ending_assault_fail/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_ending_assault_fail",
+    "lineIndex": 3,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "antiterror",
+    "text": "Попробуйте пройти историю ещё раз, делая акцент на сбор информации и комбинированный подход.",
+    "outputRelPath": "assets/voices/generated/at_ending_assault_fail/l004_curator.mp3"
+  },
+  {
+    "nodeId": "at_ending_evaluate",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Переговорщик отвлекает лидера у двери, группа врывается в тот момент, когда позиции захватчиков наиболее уязвимы.",
+    "outputRelPath": "assets/voices/generated/at_ending_evaluate/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_ending_evaluate",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Заложников выводят, угроза нейтрализуется. Потерь среди гражданских удаётся избежать.",
+    "outputRelPath": "assets/voices/generated/at_ending_evaluate/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "at_ending_evaluate",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Хорошее решение, Жандос. Ты использовал и информацию, и переговоры, и подготовку группы.",
+    "outputRelPath": "assets/voices/generated/at_ending_evaluate/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_ending_evaluate",
+    "lineIndex": 3,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "antiterror",
+    "text": "Вы увидели один из вариантов развития подобной ситуации. В реальной службе КНБ каждая такая история уникальна, но подход, который вы выбрали, помогает снижать риск для людей.",
+    "outputRelPath": "assets/voices/generated/at_ending_evaluate/l004_curator.mp3"
+  },
+  {
+    "nodeId": "at_ending_talk_fail",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Переговоры затягиваются. Захватчики привыкают к тому, что серьёзных последствий нет, и начинают вести себя всё агрессивнее.",
+    "outputRelPath": "assets/voices/generated/at_ending_talk_fail/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_ending_talk_fail",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "В какой-то момент внутри что-то идёт не по плану — слышны крики, выстрелы. Сценарий останавливают.",
+    "outputRelPath": "assets/voices/generated/at_ending_talk_fail/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "at_ending_talk_fail",
+    "lineIndex": 2,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Словами можно выиграть время, но без реальной готовности к действиям мы сами загоняем себя в угол.",
+    "outputRelPath": "assets/voices/generated/at_ending_talk_fail/l003_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_ending_talk_fail",
+    "lineIndex": 3,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "antiterror",
+    "text": "Переговоры — важный инструмент, но не единственный. Попробуйте вновь, комбинируя диалог, разведку и подготовку группы.",
+    "outputRelPath": "assets/voices/generated/at_ending_talk_fail/l004_curator.mp3"
+  },
+  {
+    "nodeId": "at_final_plan",
+    "lineIndex": 0,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "У нас есть переговоры, позиция группы и часть сведений о том, что внутри. Идеального варианта всё равно не будет.",
+    "outputRelPath": "assets/voices/generated/at_final_plan/l001_commander.mp3"
+  },
+  {
+    "nodeId": "at_final_plan",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Жандос, какой план ты предлагаешь?",
+    "outputRelPath": "assets/voices/generated/at_final_plan/l002_commander.mp3"
+  },
+  {
+    "nodeId": "at_intro",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "antiterror",
+    "text": "Вы выбрали направление «Антитеррор». Это интерактивная история о работе сотрудников КНБ в условиях угрозы захвата заложников.",
+    "outputRelPath": "assets/voices/generated/at_intro/l001_curator.mp3"
+  },
+  {
+    "nodeId": "at_intro",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "antiterror",
+    "text": "Сюжет и герои вымышлены, но отражают типичные дилеммы: как действовать, когда на кону — жизнь людей, а решений мало.",
+    "outputRelPath": "assets/voices/generated/at_intro/l002_curator.mp3"
+  },
+  {
+    "nodeId": "at_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Ночью оперативная группа получает сигнал: в офисном здании в центре города захвачены заложники.",
+    "outputRelPath": "assets/voices/generated/at_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "at_intro",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Жандос, поднимайся. Смена только началась, а у нас уже серьёзный вызов. Готов?",
+    "outputRelPath": "assets/voices/generated/at_intro/l004_commander.mp3"
+  },
+  {
+    "nodeId": "at_mid_assault",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Пока переговорщик удерживает диалог, штурмовая группа по служебным коридорам выходит к нужному этажу.",
+    "outputRelPath": "assets/voices/generated/at_mid_assault/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_mid_assault",
+    "lineIndex": 1,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "antiterror",
+    "text": "Камеры частично перекрыты, но по планировке и косвенным признакам мы примерно понимаем, где кто находится.",
+    "outputRelPath": "assets/voices/generated/at_mid_assault/l002_teammate.mp3"
+  },
+  {
+    "nodeId": "at_mid_assault",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Риск высокий, но инициативу можно перехватить. Главное — не дать им понять, что мы уже рядом.",
+    "outputRelPath": "assets/voices/generated/at_mid_assault/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_mid_balanced",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Переговоры дают время и отвлечение, а штурмовая группа аккуратно выходит в служебные помещения рядом с офисом.",
+    "outputRelPath": "assets/voices/generated/at_mid_balanced/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_mid_balanced",
+    "lineIndex": 1,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "antiterror",
+    "text": "По планировке выходим к техкомнате рядом с помещением, где держат людей. Если дверь вскрыть тихо, это даст серьёзное преимущество.",
+    "outputRelPath": "assets/voices/generated/at_mid_balanced/l002_teammate.mp3"
+  },
+  {
+    "nodeId": "at_mid_balanced",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "У нас есть шанс подойти максимально близко незамеченными. Осталось решить, как работать с замком.",
+    "outputRelPath": "assets/voices/generated/at_mid_balanced/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_mid_strategy",
+    "lineIndex": 0,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "У нас есть часть данных и понимание, как лидер себя ведёт. Идеальной картины всё равно не будет.",
+    "outputRelPath": "assets/voices/generated/at_mid_strategy/l001_commander.mp3"
+  },
+  {
+    "nodeId": "at_mid_strategy",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Жандос, какую общую линию держим дальше?",
+    "outputRelPath": "assets/voices/generated/at_mid_strategy/l002_commander.mp3"
+  },
+  {
+    "nodeId": "at_mid_talk",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Переговоры продолжаются. Лидер говорит много, но мало что меняет в действиях.",
+    "outputRelPath": "assets/voices/generated/at_mid_talk/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_mid_talk",
+    "lineIndex": 1,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Он меньше кричит, но и конкретики почти нет. Такое впечатление, что он сам не уверен, чем всё закончить.",
+    "outputRelPath": "assets/voices/generated/at_mid_talk/l002_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_mid_talk",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "В реальности затяжка может сыграть и против нас, и против них. Нам всё равно нужен запасной план.",
+    "outputRelPath": "assets/voices/generated/at_mid_talk/l003_commander.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_hostage",
+    "lineIndex": 0,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Если мы идём вам навстречу, вы выводите одного заложника. Нам нужно убедиться, что вы контролируете ситуацию.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_hostage/l001_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_hostage",
+    "lineIndex": 1,
+    "speakerId": "terrorist",
+    "speakerNormalized": "terrorist",
+    "speakerName": "Террорист",
+    "scenario": "antiterror",
+    "text": "Одного выведу. Машину — ближе к входу. Я всё вижу, шевельнётесь — пожалеете.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_hostage/l002_terrorist.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_hostage",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Один из заложников выводится к выходу под прицелом. Его забирают медики и сотрудники КНБ, вы получаете фрагменты информации о том, что происходило внутри.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_hostage/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_hostage",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Риск был, но человека мы вытащили. Теперь важно правильно использовать это окно.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_hostage/l004_commander.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_proof",
+    "lineIndex": 0,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Если вы хотите, чтобы с вами считались, нам нужно видеть, что заложники живы. Покажите кого-то у двери.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_proof/l001_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_proof",
+    "lineIndex": 1,
+    "speakerId": "terrorist",
+    "speakerNormalized": "terrorist",
+    "speakerName": "Террорист",
+    "scenario": "antiterror",
+    "text": "Только в коридор, и чтобы никто к нему не подходил. Я приведу одного, но без ваших трюков.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_proof/l002_terrorist.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_proof",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Камера фиксирует фигуру заложника у двери, слышен его голос. Вы получаете подтверждение, что внутри пока все живы.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_proof/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_proof",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Хорошо. Это даёт нам часть картины и немного времени.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_proof/l004_commander.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_soft",
+    "lineIndex": 0,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Мы готовы обсуждать ваши требования. Главное — никто из заложников не должен пострадать.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_soft/l001_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_soft",
+    "lineIndex": 1,
+    "speakerId": "terrorist",
+    "speakerNormalized": "terrorist",
+    "speakerName": "Террорист",
+    "scenario": "antiterror",
+    "text": "Тогда начинайте делать, что я говорю. Машину ближе, меня слушаете — и без ваших бойцов внутри.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_soft/l002_terrorist.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_soft",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Переговоры тянутся, конкретики мало. Внутри может меняться обстановка, но увидеть это снаружи сложно.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_soft/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_soft",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Слишком долго только говорить — тоже риск. Нам нужно думать о резервном плане.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_soft/l004_commander.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_start",
+    "lineIndex": 0,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "По голосу лидер держится жёстко, но нервничает. Он хочет видеть уступки с нашей стороны.",
+    "outputRelPath": "assets/voices/generated/at_negotiation_start/l001_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_negotiation_start",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Каждое слово сейчас важно. Что скажем в первую очередь?",
+    "outputRelPath": "assets/voices/generated/at_negotiation_start/l002_commander.mp3"
+  },
+  {
+    "nodeId": "at_pre_lock",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "Штурмовая группа подходит к техдвери рядом с офисом. На ней электронный замок. Любой лишний звук может насторожить захватчиков.",
+    "outputRelPath": "assets/voices/generated/at_pre_lock/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "at_pre_lock",
+    "lineIndex": 1,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "antiterror",
+    "text": "Жандос, на панели есть несколько возможных кодов и подсказка техников. Без лишнего шума будет лучше для всех.",
+    "outputRelPath": "assets/voices/generated/at_pre_lock/l002_teammate.mp3"
+  },
+  {
+    "nodeId": "at_pre_lock",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "antiterror",
+    "text": "На панели высвечивается заметка: «Код из четырёх цифр, сумма каждой пары соседних цифр — чётная».",
+    "outputRelPath": "assets/voices/generated/at_pre_lock/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "at_timeout",
+    "lineIndex": 0,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Пока мы думали, противник перестроился. Напряжение выросло, возможности стало меньше.",
+    "outputRelPath": "assets/voices/generated/at_timeout/l001_commander.mp3"
+  },
+  {
+    "nodeId": "at_timeout",
+    "lineIndex": 1,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "antiterror",
+    "text": "Время работает против нас. Теперь придётся действовать осторожнее и наверстывать упущенное.",
+    "outputRelPath": "assets/voices/generated/at_timeout/l002_negotiator.mp3"
+  },
+  {
+    "nodeId": "at_van",
+    "lineIndex": 0,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "antiterror",
+    "text": "Первый такой выезд в этом месяце. Не забыл как надо работать?",
+    "outputRelPath": "assets/voices/generated/at_van/l001_teammate.mp3"
+  },
+  {
+    "nodeId": "at_van",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "antiterror",
+    "text": "Не отвлекаемся, на месте уже полиция, оцепление, дежурный переговорщик. Нам придётся действовать слаженно. Жандос, как ты видишь свою роль?",
+    "outputRelPath": "assets/voices/generated/at_van/l002_commander.mp3"
+  },
+  {
+    "nodeId": "bg_after_shots",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "После резкой команды и выстрелов лагерь ломается быстрее, но не чище. Нарушителей удаётся подавить, однако ночь уже пахнет не только сырой хвоей, но и тяжёлым решением.",
+    "outputRelPath": "assets/voices/generated/bg_after_shots/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_after_shots",
+    "lineIndex": 1,
+    "speakerId": "seitov",
+    "speakerNormalized": "seitov",
+    "speakerName": "Сержант Сеитов",
+    "scenario": "borderGuard",
+    "text": "Живы. Контроль удержали. Но такое всегда остаётся в памяти команды дольше, чем рапорт.",
+    "outputRelPath": "assets/voices/generated/bg_after_shots/l002_seitov.mp3"
+  },
+  {
+    "nodeId": "bg_assault_setup",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Подбираясь ползком, группа замирает, уткнувшись в холод утрамбованного лесного наста. Из-под низко стелющихся еловых веток выходит человек.",
+    "outputRelPath": "assets/voices/generated/bg_assault_setup/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_assault_setup",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Темнота размывает силуэт, а из хижины доносится незнакомая речь — не казахская и не русская.",
+    "outputRelPath": "assets/voices/generated/bg_assault_setup/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_assault_setup",
+    "lineIndex": 2,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Каждое следующее действие определит итог всей операции. Сейчас уже нельзя быть наполовину решительным.",
+    "outputRelPath": "assets/voices/generated/bg_assault_setup/l003_curator.mp3"
+  },
+  {
+    "nodeId": "bg_before_stream",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Сквозь ветви виден костёр. Между вами и лагерем шумит горный поток. Пограничники залегли в сырую опавшую хвою.",
+    "outputRelPath": "assets/voices/generated/bg_before_stream/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_before_stream",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Людей не видно, но всё говорит об их присутствии: и сам огонь, и лежащее рядом с ним что-то, похожее на брезентовую плащ-накидку.",
+    "outputRelPath": "assets/voices/generated/bg_before_stream/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_before_stream",
+    "lineIndex": 2,
+    "speakerId": "border_sergeant",
+    "speakerNormalized": "border_sergeant",
+    "speakerName": "Сержант",
+    "scenario": "borderGuard",
+    "text": "Может, это лесники?",
+    "outputRelPath": "assets/voices/generated/bg_before_stream/l003_border_sergeant.mp3"
+  },
+  {
+    "nodeId": "bg_before_stream",
+    "lineIndex": 3,
+    "speakerId": "seitov",
+    "speakerNormalized": "seitov",
+    "speakerName": "Сержант Сеитов",
+    "scenario": "borderGuard",
+    "text": "Что им здесь делать? Ночь, холод, да и лошадей не видно. Не может быть.",
+    "outputRelPath": "assets/voices/generated/bg_before_stream/l004_seitov.mp3"
+  },
+  {
+    "nodeId": "bg_before_stream",
+    "lineIndex": 4,
+    "speakerId": "border_sergeant",
+    "speakerNormalized": "border_sergeant",
+    "speakerName": "Сержант",
+    "scenario": "borderGuard",
+    "text": "Что будем делать дальше?",
+    "outputRelPath": "assets/voices/generated/bg_before_stream/l005_border_sergeant.mp3"
+  },
+  {
+    "nodeId": "bg_capture_success",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Один из нарушителей всё же кидается бежать напролом через ветки. Но сержант начеку: ловкая подножка, падение в мокрую хвою, руки быстро скручены заранее приготовленной верёвкой.",
+    "outputRelPath": "assets/voices/generated/bg_capture_success/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_capture_success",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Видя такой исход попытки бегства, двое остальных безропотно дают себя связать. Команда держит контроль, а лагерь больше не принадлежит незваным гостям.",
+    "outputRelPath": "assets/voices/generated/bg_capture_success/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_callout",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Окрик прокатывается над водой, и тишина сразу ломается. В лагере вспыхивает суета, тени бросаются в разные стороны, и скрытый подход больше невозможен.",
+    "outputRelPath": "assets/voices/generated/bg_fail_callout/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_callout",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Когда у тебя было преимущество тишины, не стоило менять его на шум и надежду на случай.",
+    "outputRelPath": "assets/voices/generated/bg_fail_callout/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_missed_smoke",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Ты отмахиваешься от дыма, и группа проходит мимо единственного точного сигнала. К утру след расползается вместе с туманом.",
+    "outputRelPath": "assets/voices/generated/bg_fail_missed_smoke/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_missed_smoke",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Иногда провал начинается не с ошибки в бою, а с одной фразы: «Показалось».",
+    "outputRelPath": "assets/voices/generated/bg_fail_missed_smoke/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_retreat",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Отступление в решающий момент ломает строй группы. Нарушители получают секунду преимущества, и один из напарников оказывается под угрозой.",
+    "outputRelPath": "assets/voices/generated/bg_fail_retreat/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_retreat",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Командир имеет право на осторожность, но не на уход из решения в тот миг, когда команда уже пошла за ним.",
+    "outputRelPath": "assets/voices/generated/bg_fail_retreat/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_wait_backup",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Ожидание подкрепления выглядит безопасно, но время работает против вас. Пока группа замирает у потока, лагерь на той стороне начинает оживать и сворачиваться.",
+    "outputRelPath": "assets/voices/generated/bg_fail_wait_backup/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_fail_wait_backup",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Безопасное решение не всегда правильное. Иногда промедление просто переводит инициативу к нарушителю.",
+    "outputRelPath": "assets/voices/generated/bg_fail_wait_backup/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "К рассвету флаг снова поднимается над заставой. Команда устала, промокла и замёрзла, но все живы.",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 1,
+    "speakerId": "seitov",
+    "speakerNormalized": "seitov",
+    "speakerName": "Сержант Сеитов",
+    "scenario": "borderGuard",
+    "text": "Какой сегодня день?",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l002_seitov.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 2,
+    "speakerId": "border_sergeant",
+    "speakerNormalized": "border_sergeant",
+    "speakerName": "Сержант",
+    "scenario": "borderGuard",
+    "text": "Двадцать восьмое мая.",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l003_border_sergeant.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 3,
+    "speakerId": "seitov",
+    "speakerNormalized": "seitov",
+    "speakerName": "Сержант Сеитов",
+    "scenario": "borderGuard",
+    "text": "Ну что ж, поздравляю вас со старым Днём пограничника. Подарков дарить не буду. Вы их сами себе сделали. Не каждый пограничник может похвастаться таким уловом.",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l004_seitov.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 4,
+    "speakerId": "border_sergeant",
+    "speakerNormalized": "border_sergeant",
+    "speakerName": "Сержант",
+    "scenario": "borderGuard",
+    "text": "Товарищ лейтенант. Наши на подмогу едут.",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l005_border_sergeant.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 5,
+    "speakerId": "sakarov",
+    "speakerNormalized": "sakarov",
+    "speakerName": "Лейтенант Сакаров",
+    "scenario": "borderGuard",
+    "text": "Вот и хорошо. Выводи задержанных, поедем домой.",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l006_sakarov.mp3"
+  },
+  {
+    "nodeId": "bg_final_clean",
+    "lineIndex": 6,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Ты справился. Каждый шаг был твоей ответственностью. Если ты готов принимать такие решения, возможно, эта служба для тебя.",
+    "outputRelPath": "assets/voices/generated/bg_final_clean/l007_curator.mp3"
+  },
+  {
+    "nodeId": "bg_final_hard",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "К утру операция завершена успешно: нарушители задержаны, группа возвращается живой. Но путь к этому результату оказался жёстче, чем мог бы быть.",
+    "outputRelPath": "assets/voices/generated/bg_final_hard/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_final_hard",
+    "lineIndex": 1,
+    "speakerId": "seitov",
+    "speakerNormalized": "seitov",
+    "speakerName": "Сержант Сеитов",
+    "scenario": "borderGuard",
+    "text": "Главное, что своих довели. Только такие ночи всегда остаются внутри дольше, чем хочется.",
+    "outputRelPath": "assets/voices/generated/bg_final_hard/l002_seitov.mp3"
+  },
+  {
+    "nodeId": "bg_final_hard",
+    "lineIndex": 2,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Ты довёл операцию до результата, но почувствовал цену каждого резкого решения. Настоящее лидерство — не только решаться, но и понимать, когда сила нужна, а когда нет.",
+    "outputRelPath": "assets/voices/generated/bg_final_hard/l003_curator.mp3"
+  },
+  {
+    "nodeId": "bg_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Плац заставы. Лёгкий дождь. Серое небо. На ветру развевается флаг Республики Казахстан.",
+    "outputRelPath": "assets/voices/generated/bg_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_intro",
+    "lineIndex": 1,
+    "speakerId": "border_chief",
+    "speakerNormalized": "border_chief",
+    "speakerName": "Начальник заставы",
+    "scenario": "borderGuard",
+    "text": "Приказываю выступить на охрану Государственной границы Республики Казахстан!",
+    "outputRelPath": "assets/voices/generated/bg_intro/l002_border_chief.mp3"
+  },
+  {
+    "nodeId": "bg_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Начальник заставы опускает руку от козырька зелёной фуражки и внимательно осматривает пограничный наряд. Оружие и снаряжение уже разобраны, часть имущества приторочена к сёдлам лошадей.",
+    "outputRelPath": "assets/voices/generated/bg_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_intro",
+    "lineIndex": 3,
+    "speakerId": "border_chief",
+    "speakerNormalized": "border_chief",
+    "speakerName": "Начальник заставы",
+    "scenario": "borderGuard",
+    "text": "Где-то в горах находятся незваные гости. Возможно, они вооружены. Ваша задача — обнаружить и задержать их, без потерь среди команды.",
+    "outputRelPath": "assets/voices/generated/bg_intro/l004_border_chief.mp3"
+  },
+  {
+    "nodeId": "bg_intro",
+    "lineIndex": 4,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Командир, сейчас важно показать лидерство. Каждый твой выбор повлияет и на команду, и на саму миссию.",
+    "outputRelPath": "assets/voices/generated/bg_intro/l005_curator.mp3"
+  },
+  {
+    "nodeId": "bg_mountain_path",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Навьюченные снаряжением и припасами лошади идут по пересечённой местности. Конец мая радует сочной зеленью, но холод всё ещё держится в воздухе.",
+    "outputRelPath": "assets/voices/generated/bg_mountain_path/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_mountain_path",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Через час после выхода зарядил мелкий дождь. По команде лейтенанта бойцы поверх ватных камуфляжных курток накинули резиновые плащи химической защиты, прихваченные в дорогу именно на такой случай.",
+    "outputRelPath": "assets/voices/generated/bg_mountain_path/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_mountain_path",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Тропа петляет по лиственному и хвойному лесу, между холмами, покрытыми свежей травой. Несколько раз приходится переходить бурную горную реку.",
+    "outputRelPath": "assets/voices/generated/bg_mountain_path/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_mountain_path",
+    "lineIndex": 3,
+    "speakerId": "sakarov",
+    "speakerNormalized": "sakarov",
+    "speakerName": "Лейтенант Сакаров",
+    "scenario": "borderGuard",
+    "text": "Дождь размоет следы. Нужно решать: ускоряться или идти осторожнее.",
+    "outputRelPath": "assets/voices/generated/bg_mountain_path/l004_sakarov.mp3"
+  },
+  {
+    "nodeId": "bg_mountain_path",
+    "lineIndex": 4,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Вот здесь и проявляется твой стиль лидерства: скорость или безопасность.",
+    "outputRelPath": "assets/voices/generated/bg_mountain_path/l005_curator.mp3"
+  },
+  {
+    "nodeId": "bg_night_attack",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Сеитов обходит костёр с одной стороны, сержант — с другой. По команде группа одновременно рвётся к хижине с автоматами наперевес.",
+    "outputRelPath": "assets/voices/generated/bg_night_attack/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_night_attack",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Секунда на реакцию. Решение должно быть точным.",
+    "outputRelPath": "assets/voices/generated/bg_night_attack/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_night_attack_escalated",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Предупредительный выстрел раскалывает тишину. Лес отвечает эхом, лагерь вспыхивает движением, и операция за долю секунды становится жёстче.",
+    "outputRelPath": "assets/voices/generated/bg_night_attack_escalated/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_night_attack_escalated",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "После такого сигнала назад дороги почти нет. Нужно либо дожимать, либо терять людей и результат.",
+    "outputRelPath": "assets/voices/generated/bg_night_attack_escalated/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_night_attack_split",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Пока группа пытается брать лагерь по одному, один из нарушителей уже чувствует опасность и дёргается в сторону леса.",
+    "outputRelPath": "assets/voices/generated/bg_night_attack_split/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_night_attack_split",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "Осторожный план дал противнику лишнюю секунду. Теперь нужно возвращать контроль прямо в движении.",
+    "outputRelPath": "assets/voices/generated/bg_night_attack_split/l002_curator.mp3"
+  },
+  {
+    "nodeId": "bg_smoke_in_fog",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "borderGuard",
+    "text": "Сквозь сырой туман почти незаметно тянется дым. Он едва различим между елями и легко мог бы показаться обманом зрения.",
+    "outputRelPath": "assets/voices/generated/bg_smoke_in_fog/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "bg_smoke_in_fog",
+    "lineIndex": 1,
+    "speakerId": "seitov",
+    "speakerNormalized": "seitov",
+    "speakerName": "Сержант Сеитов",
+    "scenario": "borderGuard",
+    "text": "Дым. Над елями.",
+    "outputRelPath": "assets/voices/generated/bg_smoke_in_fog/l002_seitov.mp3"
+  },
+  {
+    "nodeId": "bg_smoke_in_fog",
+    "lineIndex": 2,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "borderGuard",
+    "text": "В такие секунды особенно важно доверие к человеку рядом. Отмахнёшься — и можешь потерять всё.",
+    "outputRelPath": "assets/voices/generated/bg_smoke_in_fog/l003_curator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_day2_school",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Вы находитесь в школе №47. Директор Гульмира Омарова показывает вам плачевное состояние объекта: потолки текут, в спортзале плесень, дети занимаются в куртках.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_day2_school/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_day2_school",
+    "lineIndex": 1,
+    "speakerId": "gulmira",
+    "speakerNormalized": "gulmira",
+    "speakerName": "gulmira",
+    "scenario": "corruption",
+    "text": "Вот, смотрите. Обещали ремонт до сентября. Уже третий год. Дети в куртках мерзнут, уроки отменяем. А деньги... куда они ушли?",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_day2_school/l002_gulmira.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_day2_school",
+    "lineIndex": 2,
+    "speakerId": "timur",
+    "speakerNormalized": "timur",
+    "speakerName": "timur",
+    "scenario": "corruption",
+    "text": "Всё по акту. 100% готовность.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_day2_school/l003_timur.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_day2_school",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Вы задаёте вопрос Тимуру. Его реакция определится вашим выбором.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_day2_school/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_initial",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Ты открываешь папку.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_initial/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_initial",
+    "lineIndex": 1,
+    "speakerId": "mentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "corruption",
+    "text": "55 миллионов на 12 школ. Из них 12 миллионов — 'неопределённые услуги'. Красиво, да? Стройматериалы — 18 лямов, подрядные работы — 21, логистика — 3,3. А остальное? 'Услуги'. Слово-то какое мягкое.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_initial/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_initial",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Твой первый серьёзный выбор:",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_initial/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_office",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Офис ТОО «Строительная Компания». Директор Дамир Сейтжанов встречает вас с улыбкой и предлагает кофе.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_office/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_office",
+    "lineIndex": 1,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Проходите. Мы выиграли честно. Три человека построили 12 школ? А что, аутсорсинг. Субподрядчики, бригады. Всё легально.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_office/l002_damir.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_office",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Вы задаёте вопросы, выбирая направление: штаты, история регистрации или связи с департаментом.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_office/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_phone_call",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Вы дозваниваетесь до департамента.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_phone_call/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_phone_call2",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Голос на той стороне дрожит. Это главный бухгалтер — Тимур Аскаров. Он упоминает 44‑й приказ, рост цен на цемент, инфляцию...",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_phone_call2/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_phone_followup",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Тимур вздыхает, обещает прийти. Айтбеков кивает: 'Хорошо начал'.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_phone_followup/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_phone_followup2",
+    "lineIndex": 0,
+    "speakerId": "mentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "corruption",
+    "text": "День второй. Выезжаем на объект и затем к подрядчику. Дорога в Есиль. Снег, радио, заползает в кабину. Тимур молчит.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_phone_followup2/l001_mentor.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_prologue",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Поздний вечер, 23:47. Кабинет 317 в здании Антикоррупционной службы по городу Астана.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_prologue/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_prologue",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Майор Ерлан Айтбеков кладёт на стол тонкую папку. На обложке маркером: «Капремонт школ. Плановая. Без приоритета».",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_prologue/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_prologue",
+    "lineIndex": 2,
+    "speakerId": "mentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "corruption",
+    "text": "Слушай внимательно, стажёр. Если здесь пустышка — мы просто потеряем неделю. А если есть схема... потеряем нервы, возможно, друзей и, очень вероятно, карьеру.",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_prologue/l003_mentor.mp3"
+  },
+  {
+    "nodeId": "cr_kapremont_prologue",
+    "lineIndex": 3,
+    "speakerId": "mentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "corruption",
+    "text": "Здесь нет конвертов с наличкой. Нет камер с 'встречами'. Есть только «правильные» подписи, очень аккуратные цифры и формулировки, от которых юристы мурлыкают. Ты не просто читаешь документы. Ты учишься видеть, как система дышит. Каждое твоё решение будет записано. Не только что ты нашёл, а как ты на это смотрел. Готов?",
+    "outputRelPath": "assets/voices/generated/cr_kapremont_prologue/l004_mentor.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_evening",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Вторник, 22:30. Твой кабинет. Ты ждёшь. Телефон должен был позвонить.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_evening/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_friends",
+    "lineIndex": 0,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Друзья? Нет-нет... Тендер прозрачный, все видели. Протоколы на портале.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_friends/l001_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_friends",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Понимаю, Дамир. Бизнес — это связи. Кто звонит?",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_friends/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_friends",
+    "lineIndex": 2,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Никто. Реклама.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_friends/l003_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_history",
+    "lineIndex": 0,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Совпадение чистой воды. Рынок открылся после пандемии — все в стройку рванули. Мы вовремя попали.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_history/l001_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_history",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "А Гульнара Кадырова? Её имя в допсоглашениях на 12 миллионов 'услуг'.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_history/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_history",
+    "lineIndex": 2,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Консультант отличный. Знает все лазейки. Хорошая женщина, семья, дети. Без неё бы не справились.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_history/l003_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_photo_shot",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Ты фотографируешь номер. Потом звонишь Айтбекову.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_photo_shot/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_photo_shot",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Майор, номер пробейте. И слежку ставим — парень нервный.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_photo_shot/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_photo_shot",
+    "lineIndex": 2,
+    "speakerId": "aitbekov",
+    "speakerNormalized": "aitbekov",
+    "speakerName": "aitbekov",
+    "scenario": "corruption",
+    "text": "Договорились. Наружка уже в пути.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_photo_shot/l003_aitbekov.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_photos",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Выходишь из кабинета. На парковке — Mercedes G-Class Дамира с тонировкой. Номер: 001 AA 77 (элитный, правительственный район).",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_photos/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_staffing",
+    "lineIndex": 0,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Штат... ну, формально три. Я, бухгалтер, юрист. Но работы сделаны! Акты подписаны директором школы. Гульмира Омарова сама хвалила!",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_staffing/l001_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_staffing",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Акты фейковые. Мы были там — плесень по стенам.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_staffing/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day2_office_staffing",
+    "lineIndex": 2,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Плесень? Это... погодные условия. Починим. Дайте время!",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day2_office_staffing/l003_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_arrest",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Сажаешь Гульнару в машину. Наручники. Флешка — в доказательства.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_arrest/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_arrest",
+    "lineIndex": 1,
+    "speakerId": "aitbekov",
+    "speakerNormalized": "aitbekov",
+    "speakerName": "aitbekov",
+    "scenario": "corruption",
+    "text": "(по рации) Молодец. Завтра допросим. Стой дома, после работы — докладаешь.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_arrest/l002_aitbekov.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_catch_success",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Ловишь Гульнару у урны. Она пытается сломать флешку об землю, но ты перехватываешь её руку.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_catch_success/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_catch_success",
+    "lineIndex": 1,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Отдайте! Это личное! Мои заметки!",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_catch_success/l002_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_catch_success",
+    "lineIndex": 2,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Консультации? Или откаты 15% от 55 миллионов? Флешка у меня — посмотрим.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_catch_success/l003_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_chase",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Погоня пешком по заснеженному парку. Тёмные дорожки, фонари, сугробы. Быстрые решения — беги/обойди/крикни.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_chase/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_exit",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "21:55. Они выходят. Гульнара оглядывается — замечает машину.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_exit/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_analytics",
+    "lineIndex": 0,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Умный... Да, схема. Но все в доле. Асылбек наверху — он решает.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_analytics/l001_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_analytics",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Асылбек? Директор департамента?",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_analytics/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_analytics",
+    "lineIndex": 2,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Мой зять, фактически.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_analytics/l003_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_arrest",
+    "lineIndex": 0,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Арест? Без ордера? Позвоню Асылбеку — и ты на улице.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_arrest/l001_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_arrest",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Но она не вырывается. Понимает, что конец.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_arrest/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_deal",
+    "lineIndex": 0,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Ладно, 500к тебе — и разойдёмся. Или... звони копам, посмотрим, кто сломается первым.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_deal/l001_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_deal",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Признаёшь схему. И будешь свидетелем.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_deal/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_deal",
+    "lineIndex": 2,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "(кивает медленно) Флешка в обмен на защиту. Ради сына.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_deal/l003_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_dialogue",
+    "lineIndex": 0,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Мальчик, вы не знаете, с кем связались. Это не твоя лига. Дамир — пешка. Верни флешку, и забудем.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_dialogue/l001_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_recon",
+    "lineIndex": 0,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "Ха, наблюдательный. Бывшая в департаменте, вышла 'на вольные хлеба'. Сын в Лондоне учится, Оксфорд. Деньги нужны. А ты? Идеалист?",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_recon/l001_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_recon",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Деньги детей — святое. Но школы в плесени.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_recon/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_gulmira_recon",
+    "lineIndex": 2,
+    "speakerId": "gulmira_posrednica",
+    "speakerNormalized": "gulmira_posrednica",
+    "speakerName": "gulmira_posrednica",
+    "scenario": "corruption",
+    "text": "(пауза, затягивается) Дети... Ладно. Флешка — переписка. Ничего криминального. Но если сдашь меня...",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_gulmira_recon/l003_gulmira_posrednica.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_handoff",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "В салфетке — что-то блеснуло. Флешка? Дамир передаёт её Гульнаре. Она кладёт в сумочку.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_handoff/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_handoff",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Ты даёшь сигнал в рацию: 'Начинаем.'",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_handoff/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Среда, 21:00. Машина наружки у ресторана 'Abay' в центре города. Ты сидишь сзади, видеокамера готова.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day3_restaurant",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "21:14. Дамир входит. За угловым столиком — Гульнара Кадырова (38 лет, деловой костюм, холодный взгляд, сумочка Chanel). Они за угловым столиком, 40 минут: шепот, бокалы вина.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day3_restaurant/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day4_interrogation",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Допрос Тимура Аскарова. Кабинет с зеркалом, магнитофон включён. Тимур потеет, кусает ногти.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day4_interrogation/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day4_interrogation",
+    "lineIndex": 1,
+    "speakerId": "timur",
+    "speakerNormalized": "timur",
+    "speakerName": "timur",
+    "scenario": "corruption",
+    "text": "Гульнара — сестра жены Асылбека Тлеубаева, директора. Берут 12-15%. Меня на компромате: фото с вечеринки, где...",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day4_interrogation/l002_timur.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day4_interrogation",
+    "lineIndex": 2,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Расскажи всё. С начала. Хронология.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day4_interrogation/l003_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day4_interrogation",
+    "lineIndex": 3,
+    "speakerId": "timur",
+    "speakerNormalized": "timur",
+    "speakerName": "timur",
+    "scenario": "corruption",
+    "text": "Первый перевод — 450к 'консультации' Гульнаре. Потом 780k 'сопровождение'. Крипта: карты пополняли P2P, USDT на кошелёк. Асылбек звонил: 'Подпиши допсоглашение, или фото уйдут жене'. Я подписал...",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day4_interrogation/l004_timur.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day4_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Четверг, 10:00. Кабинет с блокчейном на экране. USDT-транзакции: 15k, 22k ночью. P2P-обменники Алматы. Финразведчик Даулет (40 лет) указывает на графики.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day4_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day4_intro",
+    "lineIndex": 1,
+    "speakerId": "dauleT_analyst",
+    "speakerNormalized": "daulet_analyst",
+    "speakerName": "dauleT_analyst",
+    "scenario": "corruption",
+    "text": "Вывод на наличку, дальше — карты, квартиры в Дубае. Асылбек — верх пирамиды. Министр берёт 20%, по слухам.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day4_intro/l002_daulet_analyst.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_confrontation",
+    "lineIndex": 0,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Понимаю, Асылбек Серикович. Квартира в Дубае на имя тёщи — 2 миллиона USD. Фото с видом на Бурдж-Халифа. Транши USDT ночью через P2P. Флешка Гульнары с вашей схемой откатов. 12-15% от 55 миллионов.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_confrontation/l001_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_confrontation",
+    "lineIndex": 1,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "Ложь! Полный подлог! Кто вас подослал? Айтбеков? Этот старый волк давно на меня зуб точит.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_confrontation/l002_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_arrest",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Арман входит. Наручники щёлкают. Асылбека уводят.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_arrest/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_arrest",
+    "lineIndex": 1,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "Сукин сын... Но помни: систему не сломать.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_arrest/l002_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_informant",
+    "lineIndex": 0,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "(вздыхает, голос еле слышен) Министр Бекмухамедов... Берёт 20%. Гульнара — мой буфер. Я устал...",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_informant/l001_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_informant",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Вы свидетель. Защита. Ради внуков.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_informant/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_informant",
+    "lineIndex": 2,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "(кивает) Договорились.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_informant/l003_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_investigate",
+    "lineIndex": 0,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "Умно. Вот номер... Министр Бекмухамедов. Но не звони сразу. 7 миллионов авансом.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_investigate/l001_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_end_investigate",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Ты берёшь контакты. Это расширит расследование, но поднимет ставку.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_end_investigate/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_final_choice",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Это твой выбор.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_final_choice/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Пятница, 14:00. Офис Асылбека Тлеубаева, директора департамента образования. Высокие потолки, портреты, вид на город.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_intro",
+    "lineIndex": 1,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "Молодой человек, заходите. Чай? Кофе? Или сразу к делу? Вы понимаете, с кем говорите? Департамент образования — это не просто контора. Это система. Тысячи детей, учителей, школ. Без нас Астана встанет.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_intro/l002_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_offer",
+    "lineIndex": 0,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "Сколько хотите? Миллион тенге? Два? Я переведу прямо сейчас. Карту давай.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_offer/l001_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_offer",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Он распечатывает ещё что-то со стола.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_offer/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day5_offer",
+    "lineIndex": 2,
+    "speakerId": "asylbek",
+    "speakerNormalized": "asylbek",
+    "speakerName": "asylbek",
+    "scenario": "corruption",
+    "text": "Но это не всё. Схема больше. Министр в курсе. Возьмёшь 10 миллионов — сдашь меня министру. Он заплатит больше. Мы все в одной лодке.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day5_offer/l003_asylbek.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_airport_damir",
+    "lineIndex": 0,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Билет бизнес-класс! Скорее, опаздываю!",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_airport_damir/l001_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_airport_damir",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Дамир Сейтжанов? Руки вверх! Флешка, крипта, откаты — конец игры.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_airport_damir/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_airport_damir",
+    "lineIndex": 2,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Что?! Пустите! Я дипломат! У меня связи! Билет в Грузию!",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_airport_damir/l003_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_airport_struggle",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "(Борьба. Дамир пытается вырваться, толкает чемодан. Быстрые решения.)",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_airport_struggle/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_airport_surrender",
+    "lineIndex": 0,
+    "speakerId": "damir",
+    "speakerNormalized": "damir",
+    "speakerName": "damir",
+    "scenario": "corruption",
+    "text": "Ладно! Асылбек брал 15%, Гульнара — посредник. Вот пароли от кошелька!",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_airport_surrender/l001_damir.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_airport_surrender",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Наручники щёлкают. Толпа глазеет. Дамира уводят. Ты: 'Дело закрыто'.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_airport_surrender/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_day6_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Суббота, 11:00. Аэропорт Нур-Султан, терминал вылета. Толпа пассажиров, объявления 'Рейс в Тбилиси'. Дамир Сейтжанов на стойке регистрации, паспорт в руке, чемодан Louis Vuitton.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_day6_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_finale_narration",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "Коррупция не умирает от одного ареста. Она прячется в тишине. Но сегодня тишина стала чуть громче. Мы услышали её. И она нас тоже услышала.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_finale_narration/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_finale_narration",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "«ОПЕРАЦИЯ 'СЕРЫЙ КОНТУР' завершена. Но история продолжается…»",
+    "outputRelPath": "assets/voices/generated/cr_seriy_finale_narration/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_finale_office",
+    "lineIndex": 0,
+    "speakerId": "aitbekov",
+    "speakerNormalized": "aitbekov",
+    "speakerName": "aitbekov",
+    "scenario": "corruption",
+    "text": "Дамир уже в изоляторе. Гульнара дала показания на камеру — сдала Асылбека полностью. Тимур подписал всё, что нужно. 55 миллионов украденных у детей.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_finale_office/l001_aitbekov.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_finale_office",
+    "lineIndex": 1,
+    "speakerId": "player",
+    "speakerNormalized": "player",
+    "speakerName": "player",
+    "scenario": "corruption",
+    "text": "Майор… это правда конец?",
+    "outputRelPath": "assets/voices/generated/cr_seriy_finale_office/l002_player.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_finale_office",
+    "lineIndex": 2,
+    "speakerId": "aitbekov",
+    "speakerNormalized": "aitbekov",
+    "speakerName": "aitbekov",
+    "scenario": "corruption",
+    "text": "Конец? Нет, парень. Это только трещина в стене. Система большая. Асылбек — не самый верх. Но сегодня мы её укусили. Сильно. Ты сделал работу. (пауза) Помнишь первую ночь? Папка 'Без приоритета'. Ты открыл её и не закрыл. Это уже победа.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_finale_office/l003_aitbekov.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_transition_call",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "corruption",
+    "text": "И позвонил.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_transition_call/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_transition_report",
+    "lineIndex": 0,
+    "speakerId": "aitbekov",
+    "speakerNormalized": "aitbekov",
+    "speakerName": "aitbekov",
+    "scenario": "corruption",
+    "text": "Стажёр, номер пробили — на Дамира, но зарегистрирован на тёщу из Алматы. Наружка села на хвост: поехал в 'Abay' на ужин в 19:00. Один? Нет, ждёт кого-то. Женщину.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_transition_report/l001_aitbekov.mp3"
+  },
+  {
+    "nodeId": "cr_seriy_transition_report",
+    "lineIndex": 1,
+    "speakerId": "aitbekov",
+    "speakerNormalized": "aitbekov",
+    "speakerName": "aitbekov",
+    "scenario": "corruption",
+    "text": "Будем следить. Завтра с утра — твой выезд. Не спи, это может быть наш прорыв.",
+    "outputRelPath": "assets/voices/generated/cr_seriy_transition_report/l002_aitbekov.mp3"
+  },
+  {
+    "nodeId": "curator_intro",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Здравствуй, курсант! Добро пожаловать в интерактивную игру о деятельности Комитета Национальной Безопасности.",
+    "outputRelPath": "assets/voices/generated/curator_intro/l001_curator.mp3"
+  },
+  {
+    "nodeId": "curator_intro",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Сейчас ты сможешь примерить на себя роль оперативного сотрудника и вживую посмотреть, как разные решения влияют на ситуацию.",
+    "outputRelPath": "assets/voices/generated/curator_intro/l002_curator.mp3"
+  },
+  {
+    "nodeId": "curator_intro",
+    "lineIndex": 2,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Суть проста, знакомься с ситуацией и внимательно делай свой выбор. То, как развернутся события, зависит только от тебя.",
+    "outputRelPath": "assets/voices/generated/curator_intro/l003_curator.mp3"
+  },
+  {
+    "nodeId": "curator_intro",
+    "lineIndex": 3,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Каждый твой выбор будет влиять на параметры твоего персонажа. Они появятся в начале игры. Это очень важно и скоро ты поймешь почему. А пока они будут работать в тестовом режиме",
+    "outputRelPath": "assets/voices/generated/curator_intro/l004_curator.mp3"
+  },
+  {
+    "nodeId": "curator_intro",
+    "lineIndex": 4,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Наши сотрудники работают по разным направлениям. Начнём как раз с выбора наиболее интересного для тебя направления",
+    "outputRelPath": "assets/voices/generated/curator_intro/l005_curator.mp3"
+  },
+  {
+    "nodeId": "direction_menu",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "С какого направления деятельности КНБ вы хотите начать?",
+    "outputRelPath": "assets/voices/generated/direction_menu/l001_curator.mp3"
+  },
+  {
+    "nodeId": "dt_ch2a_digital_trace",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ты копаешь глубже: машины, перемещения, связи. «Гарик» почти не оставляет цифровых следов, меняет автомобили и избегает устойчивых маршрутов.",
+    "outputRelPath": "assets/voices/generated/dt_ch2a_digital_trace/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch2a_digital_trace",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Но именно эта осторожность его и выдаёт. Среди хаоса появляется закономерность: регулярные и долгие поездки за город.",
+    "outputRelPath": "assets/voices/generated/dt_ch2a_digital_trace/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch2a_digital_trace",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Слишком системно для случайности. Ты фиксируешь повторяемость и понимаешь: дальше нужен не шум, а терпение.",
+    "outputRelPath": "assets/voices/generated/dt_ch2a_digital_trace/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch2b_first_contact",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ты выезжаешь на место. Район слишком тихий, и любое движение кажется вспышкой во мраке.",
+    "outputRelPath": "assets/voices/generated/dt_ch2b_first_contact/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch2b_first_contact",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Гараж уже закрыт, но следы говорят сами за себя: химический запах, свежие следы шин, неестественная пустота вокруг.",
+    "outputRelPath": "assets/voices/generated/dt_ch2b_first_contact/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch2b_first_contact",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Есть ещё одно ощущение: за тобой наблюдают. Ты уезжаешь, но теперь ты уже внутри этой игры.",
+    "outputRelPath": "assets/voices/generated/dt_ch2b_first_contact/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_eyes_in_night",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Начинается наблюдение. «Гарик» ведёт себя как человек, который знает правила игры.",
+    "outputRelPath": "assets/voices/generated/dt_ch3_eyes_in_night/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_eyes_in_night",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Он меняет Honda и Toyota с вместительными багажниками, оставляет телефон дома и делает демонстративно пустые поездки.",
+    "outputRelPath": "assets/voices/generated/dt_ch3_eyes_in_night/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_eyes_in_night",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Но одна деталь повторяется снова и снова: маршрут в сторону аэропорта.",
+    "outputRelPath": "assets/voices/generated/dt_ch3_eyes_in_night/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_eyes_in_night",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Как строим наблюдение дальше?",
+    "outputRelPath": "assets/voices/generated/dt_ch3_eyes_in_night/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_he_knows",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Во время наблюдения происходит странное. «Гарик» останавливается, оглядывается, меняет маршрут и на секунду как будто смотрит прямо в камеру.",
+    "outputRelPath": "assets/voices/generated/dt_ch3_he_knows/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_he_knows",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "В отделе растёт напряжение. Если он почувствовал слежку, операция может рассыпаться до того, как у вас появится полноценная доказательная база.",
+    "outputRelPath": "assets/voices/generated/dt_ch3_he_knows/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_he_knows",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Коллега давит: «Либо жмём сейчас, либо теряем его». Но доказательств всё ещё недостаточно.",
+    "outputRelPath": "assets/voices/generated/dt_ch3_he_knows/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch3_he_knows",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Как поведёшь группу?",
+    "outputRelPath": "assets/voices/generated/dt_ch3_he_knows/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch4_house_near_airport",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Адрес найден. Дом оформлен на подставное лицо, но фактически связан с «Гариком».",
+    "outputRelPath": "assets/voices/generated/dt_ch4_house_near_airport/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch4_house_near_airport",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ты фиксируешь канистры, второго человека и редкие, но долгие визиты. Химический запах чувствуется даже на расстоянии.",
+    "outputRelPath": "assets/voices/generated/dt_ch4_house_near_airport/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch4_house_near_airport",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Это уже не просто подозрение. Почти доказательство. Важно решить, что важнее сейчас: дожать материал или брать инициативу силой.",
+    "outputRelPath": "assets/voices/generated/dt_ch4_house_near_airport/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch5_lab",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Теперь картина полная. «Гарик» работает в защитном костюме. На столах колбы, реактивы, канистры в морозильнике.",
+    "outputRelPath": "assets/voices/generated/dt_ch5_lab/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch5_lab",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "«Валерий» оказывается прикрытием. Сам объект уже не похож на склад или гараж. Это действующая подпольная лаборатория.",
+    "outputRelPath": "assets/voices/generated/dt_ch5_lab/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch5_lab",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ещё немного, и они либо запустят производство в полный цикл, либо исчезнут, уничтожив всё, что вы так долго собирали.",
+    "outputRelPath": "assets/voices/generated/dt_ch5_lab/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_ch5_lab",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Финальное решение за тобой.",
+    "outputRelPath": "assets/voices/generated/dt_ch5_lab/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_contact_blow",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Аккуратный контакт оказывается не таким уж аккуратным. Проверка документов запускает цепочку лишних движений, и «Гарик» мгновенно считывает угрозу.",
+    "outputRelPath": "assets/voices/generated/dt_fail_contact_blow/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_contact_blow",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Через несколько часов адрес у аэропорта пуст. Машины исчезают, люди растворяются, а химический запах сменяется пустотой.",
+    "outputRelPath": "assets/voices/generated/dt_fail_contact_blow/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_contact_blow",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Иногда один лишний шаг ломает не только прикрытие, но и месяцы будущей работы.",
+    "outputRelPath": "assets/voices/generated/dt_fail_contact_blow/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_early_assault",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Штурм начинается слишком рано. Внутри ещё нет полной картины, часть доказательств не зафиксирована, а роль каждого фигуранта не подтверждена.",
+    "outputRelPath": "assets/voices/generated/dt_fail_early_assault/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_early_assault",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Объект удаётся вскрыть, но ключевые материалы уничтожены заранее, а связанная сеть остаётся вне досягаемости.",
+    "outputRelPath": "assets/voices/generated/dt_fail_early_assault/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_early_assault",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Силовой вход без подготовленного материала может выглядеть эффектно. Для дела это часто почти поражение.",
+    "outputRelPath": "assets/voices/generated/dt_fail_early_assault/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_infiltration",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Попытка внедрения на этой стадии оказывается слишком сырой. Канал входа не подготовлен, легенда уязвима, а среда слишком закрытая.",
+    "outputRelPath": "assets/voices/generated/dt_fail_infiltration/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_infiltration",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Фигуранты обрывают контакты и быстро чистят объект. Всё, что удаётся получить, это косвенные признаки и потерянное окно для операции.",
+    "outputRelPath": "assets/voices/generated/dt_fail_infiltration/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_infiltration",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Высокий риск должен опираться на высокий уровень подготовки. Иначе это просто ставка вслепую.",
+    "outputRelPath": "assets/voices/generated/dt_fail_infiltration/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_intercept",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Попытка перехвата происходит слишком рано. У тебя ещё нет картины сети, нет объекта и нет полной доказательной базы.",
+    "outputRelPath": "assets/voices/generated/dt_fail_intercept/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_intercept",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "«Гарик» срывается с маршрута, машины исчезают, а наблюдение теряет цель. Вместо результата остаётся только тревога в группе и пустые отчёты.",
+    "outputRelPath": "assets/voices/generated/dt_fail_intercept/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_intercept",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Рывок без материала редко выглядит как смелость. Чаще это просто подарок противнику.",
+    "outputRelPath": "assets/voices/generated/dt_fail_intercept/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_lost_case",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Сигнал уходит дальше по инстанциям. Формально ты поступил безопасно, но фактически потерял контроль над делом.",
+    "outputRelPath": "assets/voices/generated/dt_fail_lost_case/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_lost_case",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Когда информация возвращается, «Гарик» уже меняет маршруты и обнуляет контакты. Операция перестаёт быть твоей и перестаёт быть своевременной.",
+    "outputRelPath": "assets/voices/generated/dt_fail_lost_case/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_lost_case",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Иногда осторожность без участия выглядит как дисциплина. На деле это отказ от инициативы.",
+    "outputRelPath": "assets/voices/generated/dt_fail_lost_case/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_offsite_detention",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Задержание вне объекта проходит быстро, но главный ресурс дела остаётся за спиной: лаборатория, оборудование и следы производства.",
+    "outputRelPath": "assets/voices/generated/dt_fail_offsite_detention/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_offsite_detention",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Пока оформляются первые действия, сообщники успевают вычистить дом у аэропорта. Цепочка рвётся, а доказательства растворяются.",
+    "outputRelPath": "assets/voices/generated/dt_fail_offsite_detention/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_offsite_detention",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Иногда правильный человек задержан не в то время и не в том месте. Для дела этого недостаточно.",
+    "outputRelPath": "assets/voices/generated/dt_fail_offsite_detention/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_too_late",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ожидание идеального момента затягивается. Когда группа заходит на объект, лаборатория уже зачищена.",
+    "outputRelPath": "assets/voices/generated/dt_fail_too_late/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_too_late",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Они либо почувствовали давление, либо получили достаточно времени, чтобы убрать оборудование и уничтожить улики. В доме остаётся только пустота.",
+    "outputRelPath": "assets/voices/generated/dt_fail_too_late/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_fail_too_late",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ты не спугнул их. Ты просто дал им время исчезнуть.",
+    "outputRelPath": "assets/voices/generated/dt_fail_too_late/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Сентябрь 2024 года. Талгар.",
+    "outputRelPath": "assets/voices/generated/dt_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_intro",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Тишина элитного района обманчива. За высокими заборами скрывается нечто большее, чем просто частная жизнь.",
+    "outputRelPath": "assets/voices/generated/dt_intro/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "В отдел поступает сигнал: гараж, канистры, химический запах. На первый взгляд это обычная семья, но один из них, известный как «Гарик», слишком осторожен для спокойной жизни.",
+    "outputRelPath": "assets/voices/generated/dt_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_intro",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ты сидишь перед монитором. Файл тонкий. Слишком тонкий для реальной угрозы. И слишком странный, чтобы его игнорировать.",
+    "outputRelPath": "assets/voices/generated/dt_intro/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_intro",
+    "lineIndex": 4,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "С чего начнёшь работу?",
+    "outputRelPath": "assets/voices/generated/dt_intro/l005_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_timeout",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Пауза затянулась. В таких делах промедление работает на тех, кто умеет исчезать быстрее, чем появляются бумаги.",
+    "outputRelPath": "assets/voices/generated/dt_timeout/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_timeout",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Группа возвращается к наблюдению, но цена колебаний уже ощущается: напряжение растёт, а контроль слабеет.",
+    "outputRelPath": "assets/voices/generated/dt_timeout/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_win_clean_operation",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ночь. Штурм проходит быстро и точно. Группа заходит в момент, когда объект ещё активен, а фигуранты не успевают уничтожить следы.",
+    "outputRelPath": "assets/voices/generated/dt_win_clean_operation/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_win_clean_operation",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Изъято: 350 литров Альфа-PVP, 5 килограммов готового вещества и сотни литров прекурсоров. Связи раскрыты, сеть вскрыта, лаборатория остановлена.",
+    "outputRelPath": "assets/voices/generated/dt_win_clean_operation/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "dt_win_clean_operation",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "drugTraffic",
+    "text": "Ты сделал всё правильно: не спешил, когда это было опасно, и не опоздал, когда пришло время действовать.",
+    "outputRelPath": "assets/voices/generated/dt_win_clean_operation/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "intro_timeout",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Мы тратим драгоценное время. В реальной обстановке промедление оборачивается риском и растущей напряжённостью.",
+    "outputRelPath": "assets/voices/generated/intro_timeout/l001_curator.mp3"
+  },
+  {
+    "nodeId": "intro_timeout",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "intro",
+    "text": "Выберите направление быстрее, чтобы сохранить доверие команды и не терять инициативу.",
+    "outputRelPath": "assets/voices/generated/intro_timeout/l002_curator.mp3"
+  },
+  {
+    "nodeId": "nb_choice_trick",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Скажем что международные рейсы летают только с Шымкента и чтобы они направлялись туда!",
+    "outputRelPath": "assets/voices/generated/nb_choice_trick/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_choice_trick",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Именно. Это даст нам драгоценные часы на подготовку встречи в Шымкенте. Действуй.",
+    "outputRelPath": "assets/voices/generated/nb_choice_trick/l002_commander.mp3"
+  },
+  {
+    "nodeId": "nb_choice_trick",
+    "lineIndex": 2,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Есть.",
+    "outputRelPath": "assets/voices/generated/nb_choice_trick/l003_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_choice_trick2",
+    "lineIndex": 0,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Группа захвата уже выдвигается. Ты координируешь на месте. Свяжись с сопровождением. Держи связь со мной напрямую.",
+    "outputRelPath": "assets/voices/generated/nb_choice_trick2/l001_commander.mp3"
+  },
+  {
+    "nodeId": "nb_choice_trick2",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Я тоже выдвигаюсь.",
+    "outputRelPath": "assets/voices/generated/nb_choice_trick2/l002_commander.mp3"
+  },
+  {
+    "nodeId": "nb_choice_trick2",
+    "lineIndex": 2,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Есть.",
+    "outputRelPath": "assets/voices/generated/nb_choice_trick2/l003_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_choice_truth",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Скажем что требуемую сумму мы не сможем собрать здесь и нужно ехать в Шымкент",
+    "outputRelPath": "assets/voices/generated/nb_choice_truth/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_choice_truth",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Логично, хотя они могут потребовать просто все деньги что есть здесь. Ладно, попробуем убедить их лететь в Шымкент.",
+    "outputRelPath": "assets/voices/generated/nb_choice_truth/l002_commander.mp3"
+  },
+  {
+    "nodeId": "nb_choice_truth2",
+    "lineIndex": 0,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Вылетай на место. Ты координируешь операцию. Свяжись с сопровождением. Будь со мной на связи.",
+    "outputRelPath": "assets/voices/generated/nb_choice_truth2/l001_commander.mp3"
+  },
+  {
+    "nodeId": "nb_general_corridor",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "(мысли): Мне нужно доложить начальству. От того, как я это сделаю, зависит начало операции.",
+    "outputRelPath": "assets/voices/generated/nb_general_corridor/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_general_report",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Товарищ полковник, группа рецедивистов сбежала из специального вагона и захватила рейсовый автобус Икарус, направляются в Кызылорду",
+    "outputRelPath": "assets/voices/generated/nb_general_report/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_general_report",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Капитан, ситуация критическая, удивлен что ты так спокоен. Мне уже доложили, и Президент в курсе.",
+    "outputRelPath": "assets/voices/generated/nb_general_report/l002_commander.mp3"
+  },
+  {
+    "nodeId": "nb_general_report",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- В Кызылорде мы не сможем подготовить качественный штурм.",
+    "outputRelPath": "assets/voices/generated/nb_general_report/l003_commander.mp3"
+  },
+  {
+    "nodeId": "nb_general_report",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Нам нужно выиграть время и заманить их в удобное место. Твои предложения?",
+    "outputRelPath": "assets/voices/generated/nb_general_report/l004_commander.mp3"
+  },
+  {
+    "nodeId": "nb_general_report1",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Товарищ полковник, там террористы! Всех убьют! И там дети, и...",
+    "outputRelPath": "assets/voices/generated/nb_general_report1/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_general_report1",
+    "lineIndex": 1,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Капитан, отставить! Мне уже доложили, Президент тоже в курсе.",
+    "outputRelPath": "assets/voices/generated/nb_general_report1/l002_commander.mp3"
+  },
+  {
+    "nodeId": "nb_general_report1",
+    "lineIndex": 2,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Я и так на нервах, не разводи панику! Одно меня волнует сейчас. В Кызылорде мы не сможем подготовить качественный штурм.",
+    "outputRelPath": "assets/voices/generated/nb_general_report1/l003_commander.mp3"
+  },
+  {
+    "nodeId": "nb_general_report1",
+    "lineIndex": 3,
+    "speakerId": "commander",
+    "speakerNormalized": "commander",
+    "speakerName": "Полковник КНБ",
+    "scenario": "nabat",
+    "text": "- Нам нужно выиграть время и заманить их в удобное место. Что думаешь?",
+    "outputRelPath": "assets/voices/generated/nb_general_report1/l004_commander.mp3"
+  },
+  {
+    "nodeId": "nb_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "nabat",
+    "text": "Февраль 1992 года. Поезд «Москва—Ташкент». Во время этапирования особо опасные рецидивисты атакуют конвоиров заточками.",
+    "outputRelPath": "assets/voices/generated/nb_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb_office",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "nabat",
+    "text": "Тем временем у нашего героя проходит обычное дежурство, когда вдруг...",
+    "outputRelPath": "assets/voices/generated/nb_office/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb_office_call",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "nabat",
+    "text": "*Громкий, резкий звонок телефона оперативной связи*",
+    "outputRelPath": "assets/voices/generated/nb_office_call/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Дежурный по управлению, Капитан _____, слушаю",
+    "outputRelPath": "assets/voices/generated/nb_office2/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 1,
+    "speakerId": "call",
+    "speakerNormalized": "call",
+    "speakerName": "Голос по телефону",
+    "scenario": "nabat",
+    "text": "- Капитан, срочное донесение. Группа рецидивистов, которых перевозили в специальном вагоне выбрались на свободу.",
+    "outputRelPath": "assets/voices/generated/nb_office2/l002_call.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 2,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Что?! Как это произошло?!",
+    "outputRelPath": "assets/voices/generated/nb_office2/l003_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 3,
+    "speakerId": "call",
+    "speakerNormalized": "call",
+    "speakerName": "Голос по телефону",
+    "scenario": "nabat",
+    "text": "- Это не все, они захватили автобус. Требуют самолет и валюту. Грозят расстрелом заложников.",
+    "outputRelPath": "assets/voices/generated/nb_office2/l004_call.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 4,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Успокойтесь. Говорите четко. Какой автобус? Сколько их? Куда направляются?",
+    "outputRelPath": "assets/voices/generated/nb_office2/l005_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 5,
+    "speakerId": "call",
+    "speakerNormalized": "call",
+    "speakerName": "Голос по телефону",
+    "scenario": "nabat",
+    "text": "- Рейсовый «Икарус», Кызылорда — Сарыагаш. Пятеро рецидивистов. Вооружены! У них заложники, Капитан... там женщины и дети.",
+    "outputRelPath": "assets/voices/generated/nb_office2/l006_call.mp3"
+  },
+  {
+    "nodeId": "nb_office2",
+    "lineIndex": 6,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "nabat",
+    "text": "- Принято! Немедленно доложусь об этом",
+    "outputRelPath": "assets/voices/generated/nb_office2/l007_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb_raid",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "nabat",
+    "text": "Завладев оружием, они вырываются на свободу и захватывают рейсовый автобус «Икарус» с пассажирами на трассе.",
+    "outputRelPath": "assets/voices/generated/nb_raid/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb_unsuccess",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "nabat",
+    "text": "После неудачной попытки перехвата милицией, преступники озверели. Теперь это террористы, и они требуют самолет.",
+    "outputRelPath": "assets/voices/generated/nb_unsuccess/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival",
+    "lineIndex": 0,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "other",
+    "text": "Капитан, мои ребята всю ночь тренировались на таком же автобусе. Мы готовы к штурму. Знаем каждый винтик.",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival/l001_teammate.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival",
+    "lineIndex": 1,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "other",
+    "text": "Каков план?",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival/l002_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival",
+    "lineIndex": 0,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "other",
+    "text": "Тогда план «Б». Штурм внутри самолета. Мы уже подготовили своих людей которые выдадут себя за сотрудников экипажа. Но там тесно, риск потерь огромный.",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival/l001_teammate.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival",
+    "lineIndex": 1,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "other",
+    "text": "Центр, это сопровождение! Объект прошел последний пост. Они нервничают, кажется, что-то подозревают!",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival/l002_negotiator.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival2",
+    "lineIndex": 0,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "other",
+    "text": "На готове стоит машина. Она столкнется с автобусом чтобы остановить его.",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival2/l001_teammate.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival2",
+    "lineIndex": 1,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "other",
+    "text": "Дальше наши ребята из Отдела А возьмут все на себя.",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival2/l002_teammate.mp3"
+  },
+  {
+    "nodeId": "nb2_airport_arrival2",
+    "lineIndex": 2,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "other",
+    "text": "А если автобус все таки прорвется на полосу?",
+    "outputRelPath": "assets/voices/generated/nb2_airport_arrival2/l003_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_fail_sniper",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Выстрел! Водитель убит. Автобус теряет управление и врезается в ограждение.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_fail_sniper/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_fail_sniper",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "В хаосе второй бандит открыл огонь. Террористы уничтожены, но есть раненые среди заложников.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_fail_sniper/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_fail_sniper",
+    "lineIndex": 2,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "other",
+    "text": "Мы победили... но какой ценой?",
+    "outputRelPath": "assets/voices/generated/nb2_ending_fail_sniper/l003_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_fail_sniper2",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Вы примерили роль сотрудника Отдела «А» и выбрали один из возможных планов. В реальности у группы всегда есть несколько вариантов — попробуйте пройти сценарий ещё раз и исследовать другие развилки.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_fail_sniper2/l001_curator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_plane_ambush",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Автобус заехал в самолет. Рампа закрылась. Группа захвата блокировала выходы.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_plane_ambush/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_plane_ambush",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Началась операция по захвату нарушителей внутри самолета. Группе было тяжело координировать действия внутри самолета.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_plane_ambush/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_plane_ambush",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Во время захвата один из террористов выстрелил и пуля попала в гражданского.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_plane_ambush/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_plane_ambush",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Террористов удалось нейтрализовать, потери минимальны, Но всех волнует один вопрос: можно ли было обойтись вовсе без потерь?...",
+    "outputRelPath": "assets/voices/generated/nb2_ending_plane_ambush/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_plane_ambush2",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Тактические решения всегда балансируют риск и время. Вы реализовали один из запасных планов Отдела «А». Попробуйте пройти сценарий снова и узнать другие концовки.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_plane_ambush2/l001_curator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram",
+    "lineIndex": 0,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "other",
+    "text": "НАБАТ! ПОШЕЛ!",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram/l001_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "УДАР! КамАЗ врезается лоб-в-лоб, останавливая автобус на месте.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Спецназ влетает в окна, используя спины товарищей как живую лестницу. 4 секунды. Чистая победа.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram2",
+    "lineIndex": 0,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "other",
+    "text": "Ни одной царапины у заложников. Отличная работа! Это войдет в историю.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram2/l001_teammate.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram2",
+    "lineIndex": 1,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "other",
+    "text": "Мы все отлично сработали, считаю это успех!",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram2/l002_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram3",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Так и было в реальной жизни: штурм занял всего четыре секунды — редкий прецедент для подобных операций в мире.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram3/l001_curator.mp3"
+  },
+  {
+    "nodeId": "nb2_ending_truck_ram3",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Вы примерили роль бойца Отдела «А» и прошли по историческому плану. Попробуйте другие варианты, чтобы увидеть альтернативные развязки.",
+    "outputRelPath": "assets/voices/generated/nb2_ending_truck_ram3/l002_curator.mp3"
+  },
+  {
+    "nodeId": "nb2_gas_outcome_risk",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Сотрудник подошел к двери чтобы передать еду. Когда двери открылись он успел разглядеть ситуацию внутри.",
+    "outputRelPath": "assets/voices/generated/nb2_gas_outcome_risk/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_gas_outcome_risk",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Данные собраны. Автобус уезжает.",
+    "outputRelPath": "assets/voices/generated/nb2_gas_outcome_risk/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_gas_outcome_safe",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Бандиты успокоились. Автобус заправлен и уезжает.",
+    "outputRelPath": "assets/voices/generated/nb2_gas_outcome_safe/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_gas_station",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "other",
+    "text": "Автобус сворачивает к заправке.",
+    "outputRelPath": "assets/voices/generated/nb2_gas_station/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "nb2_gas_station",
+    "lineIndex": 1,
+    "speakerId": "terrorist",
+    "speakerNormalized": "terrorist",
+    "speakerName": "Террорист",
+    "scenario": "other",
+    "text": "Солярку! И жрать! Быстро, или я начну стрелять!",
+    "outputRelPath": "assets/voices/generated/nb2_gas_station/l002_terrorist.mp3"
+  },
+  {
+    "nodeId": "nb2_gas_station",
+    "lineIndex": 2,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "other",
+    "text": "Капитан, они свернули на заправку требуют топливо и еды. Как действуем?",
+    "outputRelPath": "assets/voices/generated/nb2_gas_station/l003_negotiator.mp3"
+  },
+  {
+    "nodeId": "nb2_highway_scene",
+    "lineIndex": 0,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "other",
+    "text": "- Капитан, это сопровождение. Мы едем по трассе, пока все спокойно.",
+    "outputRelPath": "assets/voices/generated/nb2_highway_scene/l001_negotiator.mp3"
+  },
+  {
+    "nodeId": "nb2_highway_scene",
+    "lineIndex": 1,
+    "speakerId": "zhandos",
+    "speakerNormalized": "zhandos",
+    "speakerName": "Жандос",
+    "scenario": "other",
+    "text": "- Принято, я выдвигаюсь в аэропорт, держим связь!",
+    "outputRelPath": "assets/voices/generated/nb2_highway_scene/l002_zhandos.mp3"
+  },
+  {
+    "nodeId": "nb2_highway_scene",
+    "lineIndex": 2,
+    "speakerId": "negotiator",
+    "speakerNormalized": "negotiator",
+    "speakerName": "Переговорщик КНБ",
+    "scenario": "other",
+    "text": "(мысли): Мы едем уже семь часов. Нервы на пределе.",
+    "outputRelPath": "assets/voices/generated/nb2_highway_scene/l003_negotiator.mp3"
+  },
+  {
+    "nodeId": "nb2_tactical_choice",
+    "lineIndex": 0,
+    "speakerId": "teammate",
+    "speakerNormalized": "teammate",
+    "speakerName": "Сотрудник группы Отдел А",
+    "scenario": "other",
+    "text": "Снайперы тоже на позиции, итого у нас три варианта, Капитан. Решать тебе. Автобус подходит к перекрестку.",
+    "outputRelPath": "assets/voices/generated/nb2_tactical_choice/l001_teammate.mp3"
+  },
+  {
+    "nodeId": "sc_a1_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Ночь. Главный герой заступил на смену в ОЦИБ (SOC). Всё спокойно, но одно событие кажется слишком странным, чтобы его игнорировать.",
+    "outputRelPath": "assets/voices/generated/sc_a1_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a1_intro",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "02:37. Монитор логов. В обычном потоке событий появляется нечто странное: вход под root с внешнего адреса. Jan 12 02:14:22 srv-01 sshd[1842]: Accepted password for root from 185.241.52.19 port 51322 ssh2 Jan 12 02:14:24 srv-01 sshd[1842]: pam_unix(sshd:session): session opened for user root Jan 12 02:16:03 srv-01 sshd[1842]: session closed for user root",
+    "outputRelPath": "assets/voices/generated/sc_a1_intro/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a1_intro",
+    "lineIndex": 2,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Ну вот и логи. Зашёл под рутом с дешёвого VPS. Прямо как в учебнике для первого курса. Обычно тут всё и заканчивается.",
+    "outputRelPath": "assets/voices/generated/sc_a1_intro/l003_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a1_intro",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Внутренний шум ОЦИБ(SOC): «Скорее всего брут. Но тайминг странный. Дропнул коннект через две минуты.»",
+    "outputRelPath": "assets/voices/generated/sc_a1_intro/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a1_intro",
+    "lineIndex": 4,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Как ты интерпретируешь это?.",
+    "outputRelPath": "assets/voices/generated/sc_a1_intro/l005_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a1_outcome",
+    "lineIndex": 0,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Запомни. Тут ты выбираешь не версию. Ты выбираешь стиль.",
+    "outputRelPath": "assets/voices/generated/sc_a1_outcome/l001_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a10_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Новых данных не будет. Только риск и ответственность.",
+    "outputRelPath": "assets/voices/generated/sc_a10_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a10_intro",
+    "lineIndex": 1,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Всё. Выбирай.",
+    "outputRelPath": "assets/voices/generated/sc_a10_intro/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a10_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Как поступим?.",
+    "outputRelPath": "assets/voices/generated/sc_a10_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a2_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Сканирование уже прикреплено к тикету. PORT STATE SERVICE VERSION 22/tcp open ssh OpenSSH 7.4p1 Debian 10+deb9u7 80/tcp open http Apache httpd 2.4.25 443/tcp open https Apache httpd 2.4.25 3306/tcp open mysql MySQL 5.7.33",
+    "outputRelPath": "assets/voices/generated/sc_a2_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a2_intro",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Похоже на обычную историю: устаревшие версии, неустановленный патч и возможные известные CVE.",
+    "outputRelPath": "assets/voices/generated/sc_a2_intro/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a2_intro",
+    "lineIndex": 2,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Хочешь — можешь прямо сейчас начать патчить. Отчёт будет красивый.",
+    "outputRelPath": "assets/voices/generated/sc_a2_intro/l003_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a2_intro",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Чат ОЦИБ(SOC): OpenSSH старый. Apache тоже. Набор знакомый, но не самый безопасный.",
+    "outputRelPath": "assets/voices/generated/sc_a2_intro/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a2_intro",
+    "lineIndex": 4,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Что думаешь?.",
+    "outputRelPath": "assets/voices/generated/sc_a2_intro/l005_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a3_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Wireshark. График почти ровный. Кроме одного периодичного пакета. TLSv1.2 Application Data Destination Port: 8443 Interval: 11–13 минут Payload size: ~200–230 bytes",
+    "outputRelPath": "assets/voices/generated/sc_a3_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a3_intro",
+    "lineIndex": 1,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Для эксфила объём слишком маленький. Но повторяемость делает этот трафик подозрительным.",
+    "outputRelPath": "assets/voices/generated/sc_a3_intro/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a3_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Коллега в чате: «Похоже на маяк - короткий повторяющийся сигнал. Как будто кто-то проверяет, смотрим ли мы вообще».",
+    "outputRelPath": "assets/voices/generated/sc_a3_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a3_intro",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Что делаем?.",
+    "outputRelPath": "assets/voices/generated/sc_a3_intro/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a4_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Crontab сервера. */15 * * * * root /usr/bin/python3 /tmp/.sys_update.py",
+    "outputRelPath": "assets/voices/generated/sc_a4_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a4_intro",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Скрипт находится уже давно. Права доступа выглядят обычными. Явных тревожных признаков пока нет.",
+    "outputRelPath": "assets/voices/generated/sc_a4_intro/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a4_intro",
+    "lineIndex": 2,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Тут обычно зажимают delete и идут писать отчёт.",
+    "outputRelPath": "assets/voices/generated/sc_a4_intro/l003_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a4_intro",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Твои мысли?.",
+    "outputRelPath": "assets/voices/generated/sc_a4_intro/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a5_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "History команд выглядит слишком аккуратно. wget exploit.sh chmod +x exploit.sh ./exploit.sh rm exploit.sh",
+    "outputRelPath": "assets/voices/generated/sc_a5_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a5_intro",
+    "lineIndex": 1,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Хахаха. Даже rm не забыли. Красиво.",
+    "outputRelPath": "assets/voices/generated/sc_a5_intro/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a5_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Варианты?.",
+    "outputRelPath": "assets/voices/generated/sc_a5_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a6_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Найден бинарник в корневой директории. Хэш совпадает с известным семейством. Функционал урезан. Нет persistence-модуля.",
+    "outputRelPath": "assets/voices/generated/sc_a6_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a6_intro",
+    "lineIndex": 1,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Нашли зверька. Можно выдохнуть?",
+    "outputRelPath": "assets/voices/generated/sc_a6_intro/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a6_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Внутренний голос игрока:",
+    "outputRelPath": "assets/voices/generated/sc_a6_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a7_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "HTTP-логи: GET /export?id=10241 200 OK Response size: 12 KB",
+    "outputRelPath": "assets/voices/generated/sc_a7_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a7_intro",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Данные не критичны. Формально — утечка.",
+    "outputRelPath": "assets/voices/generated/sc_a7_intro/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a7_intro",
+    "lineIndex": 2,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "На бумаге — инцидент. По факту — ерунда.",
+    "outputRelPath": "assets/voices/generated/sc_a7_intro/l003_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a7_intro",
+    "lineIndex": 3,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Что дальше?.",
+    "outputRelPath": "assets/voices/generated/sc_a7_intro/l004_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a8_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "ОЦИБ(SOC) шлет рекомендации:изоляция, патчинг, рестарт.",
+    "outputRelPath": "assets/voices/generated/sc_a8_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a8_intro",
+    "lineIndex": 1,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Безопасно — не всегда правильно. Но объяснять это потом придётся тебе.",
+    "outputRelPath": "assets/voices/generated/sc_a8_intro/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a8_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Как действуем?.",
+    "outputRelPath": "assets/voices/generated/sc_a8_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a9_intro",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Поведение меняется. В логах появляются команды по очистке history. Трафик реже.",
+    "outputRelPath": "assets/voices/generated/sc_a9_intro/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_a9_intro",
+    "lineIndex": 1,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Похоже, противник понял, что его заметили.",
+    "outputRelPath": "assets/voices/generated/sc_a9_intro/l002_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_a9_intro",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Что это значит?.",
+    "outputRelPath": "assets/voices/generated/sc_a9_intro/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_epilogue",
+    "lineIndex": 0,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Операция не заканчивается кликом. Она заканчивается моментом, когда данных больше не становится.",
+    "outputRelPath": "assets/voices/generated/sc_epilogue/l001_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_epilogue",
+    "lineIndex": 1,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Мониторы всё ещё светятся. Трафик идёт. Серверы работают. Формально — система стабильна. Можно написать отчёт, закрыть тикет, пойти спать.",
+    "outputRelPath": "assets/voices/generated/sc_epilogue/l002_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_epilogue",
+    "lineIndex": 2,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Финальная оценка: формируется профиль игрока.",
+    "outputRelPath": "assets/voices/generated/sc_epilogue/l003_narrator.mp3"
+  },
+  {
+    "nodeId": "sc_epilogue",
+    "lineIndex": 3,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "Это не приговор. И не оценка. Это твой профиль.",
+    "outputRelPath": "assets/voices/generated/sc_epilogue/l004_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_epilogue",
+    "lineIndex": 4,
+    "speakerId": "cybermentor",
+    "speakerNormalized": "mentor",
+    "speakerName": "Куратор",
+    "scenario": "silentChannel",
+    "text": "В следующий раз противник будет другим. А вот ты — тем же.",
+    "outputRelPath": "assets/voices/generated/sc_epilogue/l005_mentor.mp3"
+  },
+  {
+    "nodeId": "sc_epilogue",
+    "lineIndex": 5,
+    "speakerId": "narrator",
+    "speakerNormalized": "narrator",
+    "speakerName": "narrator",
+    "scenario": "silentChannel",
+    "text": "Экран гаснет не потому, что всё закончилось, а потому, что ты сделал выбор, как будешь работать в следующий раз.",
+    "outputRelPath": "assets/voices/generated/sc_epilogue/l006_narrator.mp3"
+  },
+  {
+    "nodeId": "stub_anticor",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Здесь появится обновлённый сценарий по противодействию коррупции: работа с сигналами, документами и партнёрами.",
+    "outputRelPath": "assets/voices/generated/stub_anticor/l001_curator.mp3"
+  },
+  {
+    "nodeId": "stub_anticor",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Модуль в разработке. Пока можете попробовать другие направления.",
+    "outputRelPath": "assets/voices/generated/stub_anticor/l002_curator.mp3"
+  },
+  {
+    "nodeId": "stub_corruption",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Здесь в будущем появится сценарий по противодействию коррупции: оперативная работа, координация с другими органами, защита свидетелей.",
+    "outputRelPath": "assets/voices/generated/stub_corruption/l001_curator.mp3"
+  },
+  {
+    "nodeId": "stub_corruption",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Пока этот модуль в разработке. Вы можете вернуться к выбору направления и пройти сценарий по антитеррору.",
+    "outputRelPath": "assets/voices/generated/stub_corruption/l002_curator.mp3"
+  },
+  {
+    "nodeId": "stub_cyber",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "В будущем здесь появится сценарий по кибербезопасности: атаки на инфраструктуру, реагирование и работа с цифровыми доказательствами.",
+    "outputRelPath": "assets/voices/generated/stub_cyber/l001_curator.mp3"
+  },
+  {
+    "nodeId": "stub_cyber",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Пока модуль недоступен. Предлагаю вернуться к меню и выбрать антитеррор.",
+    "outputRelPath": "assets/voices/generated/stub_cyber/l002_curator.mp3"
+  },
+  {
+    "nodeId": "stub_drugs",
+    "lineIndex": 0,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Этот модуль будет посвящён борьбе с незаконным оборотом наркотиков: аналитика, оперативные мероприятия, безопасность граждан.",
+    "outputRelPath": "assets/voices/generated/stub_drugs/l001_curator.mp3"
+  },
+  {
+    "nodeId": "stub_drugs",
+    "lineIndex": 1,
+    "speakerId": "curator",
+    "speakerNormalized": "curator",
+    "speakerName": "Куратор",
+    "scenario": "other",
+    "text": "Сценарий готовится. Сейчас вы можете вернуться и выбрать другое направление.",
+    "outputRelPath": "assets/voices/generated/stub_drugs/l002_curator.mp3"
+  }
+]
