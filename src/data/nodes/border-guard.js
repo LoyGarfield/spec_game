@@ -8,7 +8,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_intro: {
     id: "bg_intro",
-    background: "assets/border_guard/act1.jpeg",
+    background: "assets/border_guard/act1.png",
     phase: "Защита государственной границы · Сцена 1",
     progress: "Постановка задачи",
     lines: [
@@ -57,7 +57,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_mountain_path: {
     id: "bg_mountain_path",
-    background: "assets/border_guard/act2.jpeg",
+    background: "assets/border_guard/act2.png",
     phase: "Защита государственной границы · Сцена 2",
     progress: "Путь в горы",
     lines: [
@@ -101,7 +101,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_smoke_in_fog: {
     id: "bg_smoke_in_fog",
-    background: "assets/border_guard/act3.jpeg",
+    background: "assets/border_guard/act3.png",
     phase: "Защита государственной границы · Сцена 3",
     progress: "Дым в тумане",
     lines: [
@@ -144,7 +144,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_before_stream: {
     id: "bg_before_stream",
-    background: "assets/border_guard/act4.jpeg",
+    background: "assets/border_guard/act4.png",
     phase: "Защита государственной границы · Сцена 4",
     progress: "Перед потоком",
     lines: [
@@ -183,7 +183,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_assault_setup: {
     id: "bg_assault_setup",
-    background: "assets/border_guard/act6.jpeg",
+    background: "assets/border_guard/act6.png",
     phase: "Защита государственной границы · Сцена 5",
     progress: "Штурм",
     lines: [
@@ -217,7 +217,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_night_attack: {
     id: "bg_night_attack",
-    background: "assets/border_guard/act6.jpeg",
+    background: "assets/border_guard/act6.png",
     phase: "Защита государственной границы · Сцена 6",
     progress: "Ночное нападение",
     lines: [
@@ -255,7 +255,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_night_attack_split: {
     id: "bg_night_attack_split",
-    background: "assets/border_guard/act7.jpeg",
+    background: "assets/border_guard/act7.png",
     phase: "Защита государственной границы · Сцена 6",
     progress: "Ночное нападение",
     lines: [
@@ -276,10 +276,10 @@ window.NODES_BORDER_GUARD = {
       }
     ],
   },
-
+  
   bg_night_attack_escalated: {
     id: "bg_night_attack_escalated",
-    background: "assets/border_guard/act8.jpeg",
+    background: "assets/border_guard/act8.png",
     phase: "Защита государственной границы · Сцена 6",
     progress: "Ночное нападение",
     lines: [
@@ -303,7 +303,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_capture_success: {
     id: "bg_capture_success",
-    background: "assets/border_guard/act7.jpeg",
+    background: "assets/border_guard/act7.png",
     phase: "Защита государственной границы · Сцена 7",
     progress: "Задержание",
     lines: [
@@ -323,7 +323,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_after_shots: {
     id: "bg_after_shots",
-    background: "assets/border_guard/act7.jpeg",
+    background: "assets/border_guard/act7.png",
     phase: "Защита государственной границы · Сцена 7",
     progress: "Жёсткое задержание",
     lines: [
@@ -343,7 +343,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_final_clean: {
     id: "bg_final_clean",
-    background: "assets/border_guard/act9.png",
+    background: "assets/border_guard/act8.png",
     phase: "Защита государственной границы · Финал",
     progress: "Рассвет над заставой",
     ending: true,
@@ -384,7 +384,7 @@ window.NODES_BORDER_GUARD = {
 
   bg_final_hard: {
     id: "bg_final_hard",
-    background: "assets/border_guard/act9.png",
+    background: "assets/border_guard/act8.png",
     phase: "Защита государственной границы · Финал",
     progress: "Тяжёлый успех",
     ending: true,
