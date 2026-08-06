@@ -79,7 +79,6 @@ const DEFAULT_TIMEOUT = {
   durationMs: 30000,
   effects: { tension: +2, trust: -1 },
 };
-const STATELESS_SCENARIOS = new Set(["anticor", "corruption", "borderGuard"]);
 
 let lastSpeakerSide = "right"; // значение не важно, фиксируем правую сторону
 
@@ -101,18 +100,59 @@ const SCENARIO_PREFIXES = {
   borderGuard: ["bg_"],
 };
 const VEIL_FADE_MS = 550;
+// Для каждого сценария перечислены ровно те статы (из 8 общих), которые
+// реально меняются его choices/effects — чтобы на панели не было "мёртвых"
+// полосок и не было скрытых изменений, которые игрок не видит.
 const SCENARIO_STATS = {
   default: [
     { key: "trust", label: "Доверие" },
     { key: "tension", label: "Напряжённость" },
     { key: "intel", label: "Разведданные" },
   ],
+  antiterror: [
+    { key: "trust", label: "Доверие" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "intel", label: "Разведданные" },
+  ],
+  corruption: [
+    { key: "recon", label: "Разведнавыки" },
+    { key: "analytics", label: "Аналитика" },
+    { key: "decision", label: "Быстрое решение" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "trust", label: "Доверие" },
+  ],
+  nabat: [
+    { key: "trust", label: "Доверие" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "confidence", label: "Самоуверенность" },
+    { key: "speed", label: "Скорость" },
+  ],
   silentChannel: [
     { key: "analytics", label: "Аналитика" },
     { key: "recon", label: "Разведнавыки" },
     { key: "decision", label: "Быстрое решение" },
     { key: "speed", label: "Скорость" },
+  ],
+  drugTraffic: [
+    { key: "trust", label: "Доверие" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "intel", label: "Разведданные" },
+  ],
+  borderGuard: [
+    { key: "trust", label: "Доверие" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "decision", label: "Быстрое решение" },
     { key: "confidence", label: "Самоуверенность" },
+    { key: "speed", label: "Скорость" },
+  ],
+  flashRoyale: [
+    { key: "trust", label: "Доверие" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "confidence", label: "Самоуверенность" },
+    { key: "analytics", label: "Аналитика" },
+    { key: "recon", label: "Разведнавыки" },
+    { key: "intel", label: "Разведданные" },
+    { key: "decision", label: "Быстрое решение" },
   ],
 };
 const voicePlayer = new Audio();
@@ -368,12 +408,11 @@ function startScenarioPreload(scenarioId, targetNext) {
     });
 }
 
-// Получить текущий узел
+
 function getCurrentNode() {
   return NODES[state.nodeId];
 }
 
-// Показать текущую реплику (для диалогового узла)
 function showCurrentLine() {
   const node = getCurrentNode();
   if (!node) {
@@ -383,11 +422,11 @@ function showCurrentLine() {
   }
   stopVoice();
 
-  // Скрываем текст/имя до загрузки ассетов, чтобы не было рассинхрона
+
   nameEl.style.opacity = "0";
   textEl.style.opacity = "0";
 
-  // Если это мини-игра, запускаем её
+
   if (node.type === "minigame") {
     clearChoiceTimer();
     runMinigameNode(node);
@@ -398,12 +437,12 @@ function showCurrentLine() {
   const shouldPlayVoice = state.voiceQueued;
   state.voiceQueued = false;
 
-  // Фон: если говорит куратор — всегда bg_hq
+
   let bgPath = node.background || "";
   if (line.speaker === "curator") {
     bgPath = CURATOR_BG;
   }
-  // Персонаж и текст — после загрузки ассетов, чтобы обновляться одновременно
+
   const ch =
     CHARACTERS[line.speaker] || CHARACTERS["narrator"] || { name: "", sprite: "" };
   const speakerId = line.speaker;
@@ -412,7 +451,7 @@ function showCurrentLine() {
     spriteEl.dataset.speakerId === speakerId &&
     spriteEl.dataset.spritePath === spritePath;
 
-  // Метаданные и UI
+
   phaseLabel.textContent = node.phase || "";
   progressLabel.textContent = node.progress || "";
   restartBtn.classList.toggle("hidden", !node.ending);
@@ -425,11 +464,9 @@ function showCurrentLine() {
   const bgChanged = bgPath && bgEl.dataset.currentBg !== bgPath;
   const needWaitAssets = bgChanged || !isSameSprite;
 
-  // Сразу применяем сторону персонажа
   applySpeakerSide(getSpeakerSide(speakerId));
 
   if (needWaitAssets) {
-    // Скрываем текст и спрайт, если меняем ассеты
     nameEl.style.opacity = "0";
     textEl.style.opacity = "0";
     if (bgChanged) {
@@ -442,7 +479,6 @@ function showCurrentLine() {
       spriteEl.removeAttribute("src");
     }
   } else {
-    // Ассеты те же — обновляем текст мгновенно
     nameEl.textContent = ch.name || "";
     textEl.textContent = line.text;
     nameEl.style.opacity = "1";
@@ -457,7 +493,6 @@ function showCurrentLine() {
     return;
   }
 
-  // Синхронная смена фона/спрайта/текста после загрузки ассетов
   const loadToken = ++assetLoadToken;
 
   Promise.all([
@@ -481,7 +516,6 @@ function showCurrentLine() {
         });
       }
 
-      // финализируем спрайт после небольшой задержки, чтобы анимация отработала
       setTimeout(() => {
         if (loadToken !== assetLoadToken) return;
 
@@ -491,7 +525,6 @@ function showCurrentLine() {
           if (!isSameSprite) {
             spriteEl.src = spritePath;
             spriteEl.style.transform = "translateY(20px)";
-            // принудительно сбрасываем анимацию
             void spriteEl.offsetHeight;
           }
           requestAnimationFrame(() => {
@@ -506,7 +539,6 @@ function showCurrentLine() {
           spriteEl.style.transform = "translateY(30px)";
         }
 
-        // Обновляем имя/текст после того, как ассеты готовы
         nameEl.textContent = ch.name || "";
         textEl.textContent = line.text;
         requestAnimationFrame(() => {
@@ -525,8 +557,6 @@ function showCurrentLine() {
     }, waitForBlack);
   });
 }
-
-// Запуск узла мини-игры
 function runMinigameNode(node) {
   state.isLocked = true;
   nextBtn.disabled = true;
@@ -571,6 +601,10 @@ function goToNode(id) {
   state.nodeId = id;
   state.lineIndex = 0;
   showCurrentLine();
+
+  if (window.Auth?.isLoggedIn()) {
+    window.Auth.scheduleSaveProgress(GAME_STATE.stats);
+  }
 }
 
 // Обработка клика "Дальше"
@@ -588,6 +622,9 @@ function handleNext() {
     state.lineIndex += 1;
     state.voiceQueued = true;
     showCurrentLine();
+    if (window.Auth?.isLoggedIn()) {
+      window.Auth.scheduleSaveProgress(GAME_STATE.stats);
+    }
     return;
   }
 
@@ -613,7 +650,6 @@ function handleNext() {
   }
 }
 
-// Показать варианты выбора
 function renderChoices(choices) {
   choicesEl.innerHTML = "";
   startChoiceTimer(getCurrentNode());
@@ -650,10 +686,9 @@ function renderChoices(choices) {
 
         state.voiceQueued = true;
 
-        // Если выбор запускает сценарий — запоминаем его и стартовый узел
         if (choice.scenario && GAME_STATE) {
           GAME_STATE.resetScenario(choice.scenario, choice.next);
-          state.showStats = !STATELESS_SCENARIOS.has(choice.scenario);
+          state.showStats = true;
           updateUIVisibility();
           startScenarioPreload(choice.scenario, choice.next);
           return;
@@ -667,7 +702,6 @@ function renderChoices(choices) {
   });
 }
 
-// Перезапуск сценария: в начало выбранного направления (если он есть)
 function restart() {
   state.isLocked = false;
   nextBtn.disabled = false;
@@ -677,9 +711,7 @@ function restart() {
   if (GAME_STATE && GAME_STATE.startNodeForCurrent) {
     GAME_STATE.resetScenario(GAME_STATE.currentScenario, GAME_STATE.startNodeForCurrent);
     state.nodeId = GAME_STATE.startNodeForCurrent;
-    state.showStats =
-      Boolean(GAME_STATE.currentScenario) &&
-      !STATELESS_SCENARIOS.has(GAME_STATE.currentScenario);
+    state.showStats = Boolean(GAME_STATE.currentScenario);
     updateUIVisibility();
   } else {
     if (GAME_STATE) {
@@ -694,7 +726,6 @@ function restart() {
   goToNode(state.nodeId);
 }
 
-// Переход в главное меню направлений
 function goToMainMenu() {
   state.isLocked = false;
   nextBtn.disabled = false;
@@ -712,13 +743,58 @@ function goToMainMenu() {
   goToNode("direction_menu");
 }
 
-// Навешиваем обработчики
 nextBtn.addEventListener("click", handleNext);
 restartBtn.addEventListener("click", restart);
 if (menuBtn) {
   menuBtn.addEventListener("click", goToMainMenu);
 }
 
-// Старт
-showCurrentLine();
-renderStats();
+function getGameProgress() {
+  return {
+    nodeId: state.nodeId,
+    lineIndex: state.lineIndex,
+    currentScenario: GAME_STATE?.currentScenario ?? null,
+    startNodeForCurrent: GAME_STATE?.startNodeForCurrent ?? null,
+  };
+}
+
+function restoreGameProgress(progress) {
+  if (!progress || typeof progress !== "object") {
+    if (GAME_STATE) {
+      GAME_STATE.currentScenario = null;
+      GAME_STATE.startNodeForCurrent = null;
+    }
+    state.nodeId = "curator_intro";
+    state.lineIndex = 0;
+    state.showStats = false;
+    updateUIVisibility();
+    return;
+  }
+
+  if (GAME_STATE) {
+    GAME_STATE.currentScenario = progress.currentScenario ?? null;
+    GAME_STATE.startNodeForCurrent = progress.startNodeForCurrent ?? null;
+  }
+
+  state.nodeId =
+    progress.nodeId && NODES[progress.nodeId] ? progress.nodeId : "curator_intro";
+  state.lineIndex =
+    typeof progress.lineIndex === "number" ? progress.lineIndex : 0;
+  state.showStats = Boolean(GAME_STATE?.currentScenario);
+  updateUIVisibility();
+}
+
+window.getGameProgress = getGameProgress;
+window.renderGameStats = renderStats;
+
+window.initGame = function initGame(savedProgress) {
+  restoreGameProgress(savedProgress);
+  showCurrentLine();
+  renderStats();
+};
+
+window.addEventListener("beforeunload", () => {
+  if (window.Auth?.isLoggedIn() && typeof window.saveProgress === "function") {
+    window.saveProgress(GAME_STATE.stats);
+  }
+});

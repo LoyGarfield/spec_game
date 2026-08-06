@@ -25,6 +25,176 @@ body {
   min-height: 100vh;
 }
 
+
+#auth-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background:
+    radial-gradient(circle at top, rgba(56, 189, 248, 0.12), transparent 55%),
+    #020617;
+}
+
+#auth-overlay.hidden {
+  display: none;
+}
+
+#auth-card {
+  width: min(100%, 420px);
+  padding: 28px 24px 22px;
+  border-radius: 18px;
+  border: 1px solid var(--ui-border);
+  background: rgba(3, 7, 18, 0.96);
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.65);
+}
+
+#auth-brand {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+#auth-title {
+  margin: 0 0 6px;
+  font-size: 1.45rem;
+  font-weight: 600;
+}
+
+#auth-subtitle {
+  margin: 0 0 18px;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 14px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.auth-field input {
+  border-radius: 10px;
+  border: 1px solid var(--ui-border);
+  background: rgba(15, 23, 42, 0.95);
+  color: var(--text-main);
+  padding: 10px 12px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.auth-field input:focus {
+  border-color: var(--accent);
+}
+
+.auth-error {
+  margin: 0 0 12px;
+  color: #f87171;
+  font-size: 0.86rem;
+}
+
+#auth-submit-btn {
+  width: 100%;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent-soft);
+  padding: 10px 16px;
+  font-size: 0.92rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease, transform 0.08s ease;
+}
+
+#auth-submit-btn:hover:not(:disabled) {
+  background: rgba(56, 189, 248, 0.22);
+  transform: translateY(-1px);
+}
+
+#auth-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-link-btn {
+  width: 100%;
+  margin-top: 14px;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.86rem;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.auth-link-btn:hover {
+  color: var(--accent-soft);
+}
+
+#auth-loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 24px 0;
+  color: var(--text-muted);
+}
+
+.auth-spinner {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 3px solid rgba(148, 163, 184, 0.25);
+  border-top-color: var(--accent);
+  animation: auth-spin 0.8s linear infinite;
+}
+
+@keyframes auth-spin {
+  to { transform: rotate(360deg); }
+}
+
+#logout-btn {
+  border-radius: 999px;
+  border: 1px solid rgba(248, 113, 113, 0.55);
+  background: rgba(15, 23, 42, 0.9);
+  color: #fca5a5;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: border 0.15s ease, background 0.15s ease;
+}
+
+#logout-btn:hover {
+  border-color: #f87171;
+  background: rgba(127, 29, 29, 0.35);
+}
+
+.user-email-label {
+  margin-left: auto;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#game-root.hidden {
+  display: none;
+}
+
 /* Игровое поле — почти на весь экран */
 
 #game-root {
@@ -47,8 +217,9 @@ body {
   right: 8px;
   z-index: 20;
   display: flex;
-  gap: 12px;
+  gap: 8px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 #menu-btn {

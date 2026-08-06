@@ -1,9 +1,7 @@
-// Глобальное состояние игры и сценариев
 window.GAME_STATE = {
   currentScenario: null,        // например: "antiterror"
   startNodeForCurrent: null,    // например: "at_intro"
 
-  // Базовые статы. Можно расширять для других сценариев.
   stats: {
     trust: 50,    // доверие командира
     tension: 50,  // напряжённость захватчиков
@@ -12,27 +10,23 @@ window.GAME_STATE = {
     recon: 50,
     speed: 50,
     confidence: 50,
-    fatigue: 50,
-    alertness: 50,
-    involvement: 50,
-    caution: 50,  
-    discipline: 50,
     decision: 50,
   },
 
-  // Сброс стата при начале сценария
+
   resetScenario(scenarioId, startNodeId) {
     this.currentScenario = scenarioId || null;
     if (startNodeId) {
       this.startNodeForCurrent = startNodeId;
     }
 
-    Object.keys(this.stats).forEach((key) => {
-      this.stats[key] = 50;
-    });
+    if (window.Auth?.isLoggedIn()) {
+      if (typeof window.Auth.scheduleSaveProgress === "function") {
+        window.Auth.scheduleSaveProgress(this.stats);
+      }
+    }
   },
 
-  // Применить эффекты от выбора / мини-игры
   applyEffects(effects = {}) {
     Object.keys(effects).forEach((key) => {
       const delta = effects[key];
@@ -41,10 +35,16 @@ window.GAME_STATE = {
         this.stats[key] = Math.max(0, Math.min(100, this.stats[key]));
       }
     });
-    // console.log("GAME_STATE stats:", this.stats);
+
+    if (window.Auth?.isLoggedIn()) {
+      if (typeof window.Auth.scheduleSaveProgress === "function") {
+        window.Auth.scheduleSaveProgress(this.stats);
+      } else if (typeof window.saveProgress === "function") {
+        window.saveProgress(this.stats);
+      }
+    }
   },
 
-  // Проверка условий для выбора
   checkRequirements(require = {}) {
     const s = this.stats;
     const entries = Object.entries(require);
@@ -64,6 +64,3 @@ window.GAME_STATE = {
     return true;
   },
 };
-
-// На старте мы ещё не в конкретном направлении
-window.GAME_STATE.resetScenario(null, null);

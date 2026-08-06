@@ -53,19 +53,19 @@ window.NODES_ANTITERROR = {
         label: "«Сначала разобраться в обстановке и задавать правильные вопросы»",
         note: "Спокойный, аналитический подход. Повышает доверие и разведданные.",
         next: "at_arrival",
-        effects: { trust: +1, intel: +1 },
+        effects: { trust: +10, intel: +10 },
       },
       {
         label: "«Если честно, я больше про действие. Лишнее время играет против заложников»",
         note: "Добавляет решительности, но повышает напряжённость.",
         next: "at_arrival",
-        effects: { tension: +1, trust: -1 },
+        effects: { tension: +10, trust: -5 },
       },
       {
         label: "«Готов подстраховать группу и следить за деталями, чтобы ничего не упустить»",
         note: "Умеренный ответ, немного усиливает доверие.",
         next: "at_arrival",
-        effects: { trust: +1 },
+        effects: { trust: +10 },
       },
     ],
   },
@@ -98,21 +98,21 @@ window.NODES_ANTITERROR = {
         label: "«Запросить планировку здания и записи с камер — без этого мы слепы»",
         note: "Усиливает разведданные и доверие.",
         next: "at_arrival_info",
-        effects: { intel: +2, trust: +1 },
+        effects: { intel: +15, trust: +10 },
       },
       {
         label:
           "«Сначала отвести гражданских на безопасную дистанцию и укрепить периметр»",
         note: "Верное решение по безопасности, повышает доверие, но данных меньше.",
         next: "at_arrival_info",
-        effects: { trust: +2 },
+        effects: { trust: +15 },
       },
       {
         label:
           "«Параллельно уже сейчас готовим варианты штурма — момент можем упустить»",
         note: "Повышает напряжённость, снижает доверие, разведданные остаются слабыми.",
         next: "at_arrival_info",
-        effects: { tension: +2, trust: -1 },
+        effects: { tension: +15, trust: -5 },
       },
     ],
   },
@@ -165,21 +165,21 @@ window.NODES_ANTITERROR = {
         label: "«Нам нужно подтверждение, что заложники живы»",
         note: "Усиливает разведданные, умеренный риск.",
         next: "at_negotiation_proof",
-        effects: { intel: +2 },
+        effects: { intel: +15 },
       },
       {
         label:
           "«Предложим вывести одного заложника “в знак доверия”, пообещаем не штурмовать прямо сейчас»",
         note: "Повышает доверие к тебе, но и напряжение внутри.",
         next: "at_negotiation_hostage",
-        effects: { trust: +1, tension: +1 },
+        effects: { trust: +10, tension: +10 },
       },
       {
         label:
           "«Покажем готовность частично выполнять требования, лишь бы они не трогали людей»",
         note: "Снижает напряжение, но даёт меньше рычагов.",
         next: "at_negotiation_soft",
-        effects: { tension: -1, trust: -1 },
+        effects: { tension: -5, trust: -5 },
       },
     ],
   },
@@ -297,20 +297,20 @@ window.NODES_ANTITERROR = {
         label: "«Усиливаем переговоры, максимально избегаем штурма»",
         note: "Снижает напряжение, но даёт захватчикам больше времени.",
         next: "at_mid_talk",
-        effects: { tension: -1, intel: -1 },
+        effects: { tension: -5, intel: -5 },
       },
       {
         label: "«Готовим штурм, переговоры — как отвлечение»",
         note: "Повышает напряжённость, но даёт шанс на инициативу.",
         next: "at_mid_assault",
-        effects: { tension: +2, trust: +1 },
+        effects: { tension: +15, trust: +10 },
       },
       {
         label:
           "«Комбинируем: тянем время разговором и аккуратно подводим группу ближе»",
         note: "Более профессиональный и взвешенный подход.",
         next: "at_mid_balanced",
-        effects: { intel: +1, trust: +1 },
+        effects: { intel: +10, trust: +10 },
       },
     ],
   },
@@ -433,8 +433,8 @@ window.NODES_ANTITERROR = {
       // B: 4+2=6, 2+8=10, 8+6=14 → все чётные → правильный
       // C: 1+3=4, 3+5=8, 5+9=14 — тоже чётные, но техника, как правило, использует комбинации с чётными и разными числами — оставим B как оптимальный код
       correctId: "B",
-      effectsOnSuccess: { intel: +1, trust: +1 },
-      effectsOnFail: { tension: +1, trust: -1 },
+      effectsOnSuccess: { intel: +10, trust: +10 },
+      effectsOnFail: { tension: +10, trust: -5 },
       nextOnSuccess: "at_after_lock_good",
       nextOnFail: "at_after_lock_bad",
     },
@@ -518,13 +518,13 @@ window.NODES_ANTITERROR = {
         label: "«Жесткий штурм через дверь, без ожидания»",
         note: "Максимальный риск для заложников, особенно при высокой напряжённости.",
         next: "at_ending_assault_fail",
-        effects: { tension: +1 },
+        effects: { tension: +10 },
       },
       {
         label: "«Сделаем упор на переговоры, избегая силового входа до последнего»",
         note: "При слабых данных и высокой напряжённости может обернуться плохо.",
         next: "at_ending_talk_fail",
-        effects: { tension: -1 },
+        effects: { tension: -5 },
       },
       {
         label:
@@ -532,7 +532,7 @@ window.NODES_ANTITERROR = {
         note:
           "Более профессиональный подход, особенно при достаточной разведке.",
         next: "at_ending_evaluate",
-        effects: { trust: +1 },
+        effects: { trust: +10 },
         require: {
           intelMin: 1,
         },
