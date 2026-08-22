@@ -10,4 +10,5 @@ window.ALL_NODES = {
   ...window.NODES_SILENT_CHANNEL,
   ...window.NODES_DRUG_TRAFFIC,
   ...window.NODES_BORDER_GUARD,
+  ...window.NODES_NTK_CASE,
 };

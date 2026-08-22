@@ -14,11 +14,16 @@ window.GAME_STATE = {
   },
 
 
+  // Сброс стата при начале сценария
   resetScenario(scenarioId, startNodeId) {
     this.currentScenario = scenarioId || null;
     if (startNodeId) {
       this.startNodeForCurrent = startNodeId;
     }
+
+    Object.keys(this.stats).forEach((key) => {
+      this.stats[key] = 50;
+    });
 
     if (window.Auth?.isLoggedIn()) {
       if (typeof window.Auth.scheduleSaveProgress === "function") {

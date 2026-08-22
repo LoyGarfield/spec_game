@@ -83,7 +83,7 @@ window.NODES_NABAT = {
     lines: [
       {
         speaker: "zhandos",
-        text: "- Дежурный по управлению, Капитан _____, слушаю",
+        text: "- Дежурный по управлению, Капитан Омаров, слушаю",
       },
       {
         speaker: "call",
@@ -129,13 +129,13 @@ window.NODES_NABAT = {
         label: "Ворваться и кричать: «Товарищ полковник, там террористы! Всех убьют!",
         note: "Эмоциональный подход. Быстрая реакция, но выглядит как паника.",
         next: "nb_general_report1",
-        effects: { tension: +10, confidence: +10 },
+        effects: { tension: -10, confidence: +5, trust: -10 },
       },
       {
         label: "Доложить по форме: «Товарищ полковник, ЧП. Захвачен автобус. Жду приказов.",
         note: "Профессиональный подход. Повышает авторитет.",
         next: "nb_general_report",
-        effects: { speed: +15, confidence: +10 },
+        effects: { tension: +10, trust: +10 },
       },
     ],
   },
@@ -166,15 +166,15 @@ window.NODES_NABAT = {
     choices: [
       {
         label: "«Скажем что такую сумму денег мы не соберем здесь и пусть отправляются в Шымкент»",
-        note: "Честный подход. Рискованно, бандиты на взводе могут не поверить.",
+        note: "Рискованно, бандиты на взводе могут не поверить.",
         next: "nb_choice_truth",
-        effects: { tension: +10, confidence: +10 },
+        effects: { tension: -5, trust: -5 },
       },
       {
         label: "«Скажем, что международный рейс возможен только из Шымкента»",
         note: "Даст нам выигрыш во времени и перенаправит автобус куда нам нужно.",
         next: "nb_choice_trick",
-        effects: { speed: +15, confidence: +10 },
+        effects: { speed: +10, confidence: +10, trust: +5 },
       },
     ],
   },
@@ -205,15 +205,15 @@ window.NODES_NABAT = {
     choices: [
       {
         label: "«Скажем что такую сумму денег мы не соберем здесь и пусть отправляются в Шымкент»",
-        note: "Честный подход. Рискованно, бандиты на взводе могут не поверить.",
+        note: "Рискованно, бандиты на взводе могут не поверить.",
         next: "nb_choice_truth",
-        effects: { tension: +10, confidence: +10 },
+        effects: { tension: -5, trust: -5 },
       },
       {
         label: "«Скажем, что международный рейс возможен только из Шымкента»",
         note: "Даст нам выигрыш во времени и перенаправит автобус куда нам нужно.",
         next: "nb_choice_trick",
-        effects: { speed: +15, confidence: +10 },
+        effects: { speed: +10, confidence: +10, trust: +5 },
       },
     ],
   },
@@ -345,13 +345,13 @@ window.NODES_NABAT = {
         label: "Рискнуть: Сказать оперативнику переодеться заправщиком и подойти самому",
         note: "Позволит увидеть схему салона, но высокий риск.",
         next: "nb2_gas_outcome_risk",
-        effects: { intel_collected: true }, // Логика проверки успеха (trust > 0) реализуется в движке
+        effects: { tension: -10, trust: -10, intel_collected: true }, // Логика проверки успеха (trust > 0) реализуется в движке
       },
       {
         label: "Использовать мегафон издалека и выполнить условия как они требуют",
         note: "Успокоит бандитов, но мы не узнаем деталей внутри.",
         next: "nb2_gas_outcome_safe",
-        effects: { trust: +10, intel_collected: false },
+        effects: { trust: +10, tension: +10, intel_collected: false },
       },
     ],
   },
@@ -480,19 +480,19 @@ window.NODES_NABAT = {
         label: "Снайперский выстрел",
         note: "Высокий риск.",
         next: "nb2_ending_fail_sniper",
-        effects: { outcome: "fail" },
+        effects: { trust: -10, tension: -10, speed: -10, outcome: "fail" },
       },
       {
         label: "Засада в Самолете",
-        note: "Нет гарантий, может затянуть операцию.",
+        note: "Нет гарантий, может затянуть операцию и вызвать потери.",
         next: "nb2_ending_plane_ambush",
-        effects: { outcome: "neutral" },
+        effects: { trust: -10, tension: -10, confidence: +10, outcome: "neutral" },
       },
       {
         label: "Штурм автобуса",
         note: "Требует идеального момента.",
         next: "nb2_ending_truck_ram",
-        effects: { outcome: "success_check" }, // Здесь можно добавить мини-игру на QTE
+        effects: { trust: +10, speed: +10, confidence: +5, outcome: "success_check" }, // Здесь можно добавить мини-игру на QTE
       },
     ],
   },

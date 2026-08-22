@@ -165,21 +165,21 @@ window.NODES_ANTITERROR = {
         label: "«Нам нужно подтверждение, что заложники живы»",
         note: "Усиливает разведданные, умеренный риск.",
         next: "at_negotiation_proof",
-        effects: { intel: +15 },
+        effects: { intel: +2 },
       },
       {
         label:
           "«Предложим вывести одного заложника “в знак доверия”, пообещаем не штурмовать прямо сейчас»",
         note: "Повышает доверие к тебе, но и напряжение внутри.",
         next: "at_negotiation_hostage",
-        effects: { trust: +10, tension: +10 },
+        effects: { trust: +1, tension: +1 },
       },
       {
         label:
           "«Покажем готовность частично выполнять требования, лишь бы они не трогали людей»",
         note: "Снижает напряжение, но даёт меньше рычагов.",
         next: "at_negotiation_soft",
-        effects: { tension: -5, trust: -5 },
+        effects: { tension: -1, trust: -1 },
       },
     ],
   },
@@ -297,20 +297,20 @@ window.NODES_ANTITERROR = {
         label: "«Усиливаем переговоры, максимально избегаем штурма»",
         note: "Снижает напряжение, но даёт захватчикам больше времени.",
         next: "at_mid_talk",
-        effects: { tension: -5, intel: -5 },
+        effects: { tension: -1, intel: -1 },
       },
       {
         label: "«Готовим штурм, переговоры — как отвлечение»",
         note: "Повышает напряжённость, но даёт шанс на инициативу.",
         next: "at_mid_assault",
-        effects: { tension: +15, trust: +10 },
+        effects: { tension: +2, trust: +1 },
       },
       {
         label:
           "«Комбинируем: тянем время разговором и аккуратно подводим группу ближе»",
         note: "Более профессиональный и взвешенный подход.",
         next: "at_mid_balanced",
-        effects: { intel: +10, trust: +10 },
+        effects: { intel: +1, trust: +1 },
       },
     ],
   },
@@ -420,6 +420,7 @@ window.NODES_ANTITERROR = {
   at_lock_minigame: {
     id: "at_lock_minigame",
     type: "minigame",
+      
     minigame: {
       kind: "singleChoice",
       question:
@@ -433,8 +434,8 @@ window.NODES_ANTITERROR = {
       // B: 4+2=6, 2+8=10, 8+6=14 → все чётные → правильный
       // C: 1+3=4, 3+5=8, 5+9=14 — тоже чётные, но техника, как правило, использует комбинации с чётными и разными числами — оставим B как оптимальный код
       correctId: "B",
-      effectsOnSuccess: { intel: +10, trust: +10 },
-      effectsOnFail: { tension: +10, trust: -5 },
+      effectsOnSuccess: { intel: +1, trust: +1 },
+      effectsOnFail: { tension: +1, trust: -1 },
       nextOnSuccess: "at_after_lock_good",
       nextOnFail: "at_after_lock_bad",
     },
@@ -518,13 +519,13 @@ window.NODES_ANTITERROR = {
         label: "«Жесткий штурм через дверь, без ожидания»",
         note: "Максимальный риск для заложников, особенно при высокой напряжённости.",
         next: "at_ending_assault_fail",
-        effects: { tension: +10 },
+        effects: { tension: +1 },
       },
       {
         label: "«Сделаем упор на переговоры, избегая силового входа до последнего»",
         note: "При слабых данных и высокой напряжённости может обернуться плохо.",
         next: "at_ending_talk_fail",
-        effects: { tension: -5 },
+        effects: { tension: -1 },
       },
       {
         label:
@@ -532,7 +533,7 @@ window.NODES_ANTITERROR = {
         note:
           "Более профессиональный подход, особенно при достаточной разведке.",
         next: "at_ending_evaluate",
-        effects: { trust: +10 },
+        effects: { trust: +1 },
         require: {
           intelMin: 1,
         },

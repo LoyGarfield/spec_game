@@ -113,4 +113,9 @@ window.CHARACTERS = {
     name: "Куратор",
     sprite: "assets/border_guard/curator.png",
   },
+
+  supervisor: {
+    name: "Руководитель группы",
+    sprite: "",
+  },
 };

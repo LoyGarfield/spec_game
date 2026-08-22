@@ -98,6 +98,7 @@ const SCENARIO_PREFIXES = {
   silentChannel: ["sc_"],
   drugTraffic: ["dt_"],
   borderGuard: ["bg_"],
+  ntkCase: ["ntk_"],
 };
 const VEIL_FADE_MS = 550;
 // Для каждого сценария перечислены ровно те статы (из 8 общих), которые
@@ -115,44 +116,51 @@ const SCENARIO_STATS = {
     { key: "intel", label: "Разведданные" },
   ],
   corruption: [
-    { key: "recon", label: "Разведнавыки" },
+    { key: "recon", label: "Разведка" },
     { key: "analytics", label: "Аналитика" },
-    { key: "decision", label: "Быстрое решение" },
+    { key: "decision", label: "Решительность" },
     { key: "tension", label: "Напряжённость" },
     { key: "trust", label: "Доверие" },
   ],
   nabat: [
     { key: "trust", label: "Доверие" },
     { key: "tension", label: "Напряжённость" },
-    { key: "confidence", label: "Самоуверенность" },
+    { key: "confidence", label: "Уверенность" },
     { key: "speed", label: "Скорость" },
   ],
   silentChannel: [
     { key: "analytics", label: "Аналитика" },
-    { key: "recon", label: "Разведнавыки" },
-    { key: "decision", label: "Быстрое решение" },
+    { key: "recon", label: "Разведка" },
+    { key: "decision", label: "Решительность" },
     { key: "speed", label: "Скорость" },
   ],
   drugTraffic: [
     { key: "trust", label: "Доверие" },
     { key: "tension", label: "Напряжённость" },
-    { key: "intel", label: "Разведданные" },
+    { key: "intel", label: "Данные" },
   ],
   borderGuard: [
     { key: "trust", label: "Доверие" },
     { key: "tension", label: "Напряжённость" },
-    { key: "decision", label: "Быстрое решение" },
-    { key: "confidence", label: "Самоуверенность" },
+    { key: "decision", label: "Решительность" },
+    { key: "confidence", label: "Уверенность" },
     { key: "speed", label: "Скорость" },
   ],
   flashRoyale: [
     { key: "trust", label: "Доверие" },
     { key: "tension", label: "Напряжённость" },
-    { key: "confidence", label: "Самоуверенность" },
+    { key: "confidence", label: "Уверенность" },
     { key: "analytics", label: "Аналитика" },
-    { key: "recon", label: "Разведнавыки" },
-    { key: "intel", label: "Разведданные" },
-    { key: "decision", label: "Быстрое решение" },
+    { key: "recon", label: "Разведка" },
+    { key: "intel", label: "Данные" },
+    { key: "decision", label: "Решительность" },
+  ],
+  ntkCase: [
+    { key: "analytics", label: "Доказательная база" },
+    { key: "decision", label: "Процессуальная устойчивость" },
+    { key: "intel", label: "Подтверждение ущерба" },
+    { key: "recon", label: "Разведка" },
+    { key: "trust", label: "Доверие руководителя" },
   ],
 };
 const voicePlayer = new Audio();
@@ -266,6 +274,7 @@ function getTimeoutNodeId() {
   if (scenario === "corruption") return "cr_timeout";
   if (scenario === "drugTraffic") return "dt_timeout";
   if (scenario === "borderGuard") return "bg_timeout";
+  if (scenario === "ntkCase") return "ntk_timeout";
   return "intro_timeout";
 }
 
