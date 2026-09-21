@@ -156,11 +156,10 @@ const SCENARIO_STATS = {
     { key: "decision", label: "Решительность" },
   ],
   ntkCase: [
-    { key: "analytics", label: "Доказательная база" },
-    { key: "decision", label: "Процессуальная устойчивость" },
-    { key: "intel", label: "Подтверждение ущерба" },
+    { key: "analytics", label: "Аналитика" },
+    { key: "tension", label: "Напряжённость" },
+    { key: "intel", label: "Данные" },
     { key: "recon", label: "Разведка" },
-    { key: "trust", label: "Доверие руководителя" },
   ],
 };
 const voicePlayer = new Audio();
